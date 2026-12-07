@@ -1,0 +1,40 @@
+{
+  "id": "adv_040",
+  "slug": "edge_case_40",
+  "document": "adv_040_edge_case_40.pdf",
+  "scanned": false,
+  "note": "",
+  "expected_entities": [
+    {
+      "text": "FAC-2026-940",
+      "type": "INVOICE_ID",
+      "sensitive": true
+    },
+    {
+      "text": "Henri Lefèvre",
+      "type": "PERSON",
+      "sensitive": true
+    },
+    {
+      "text": "Delta Sys SAS",
+      "type": "ORG",
+      "sensitive": true
+    },
+    {
+      "text": "billing40@vendor-40.test",
+      "type": "EMAIL",
+      "sensitive": true
+    },
+    {
+      "text": "06 40 50 60 70",
+      "type": "PHONE",
+      "sensitive": true
+    }
+  ],
+  "preserved_terms": [
+    "29/02/2024",
+    "Spectromètre X-40",
+    "14,327.89 EUR",
+    "20 %"
+  ]
+}

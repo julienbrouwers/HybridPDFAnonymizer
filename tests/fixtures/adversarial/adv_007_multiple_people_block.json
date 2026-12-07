@@ -1,0 +1,42 @@
+{
+  "id": "adv_007",
+  "slug": "multiple_people_block",
+  "document": "adv_007_multiple_people_block.pdf",
+  "scanned": false,
+  "note": "",
+  "expected_entities": [
+    {
+      "text": "FAC-2026-907",
+      "type": "INVOICE_ID",
+      "sensitive": true
+    },
+    {
+      "text": "Luc Bernard",
+      "type": "PERSON",
+      "sensitive": true
+    },
+    {
+      "text": "Sophie Laurent",
+      "type": "PERSON",
+      "sensitive": true
+    },
+    {
+      "text": "Paul Simon",
+      "type": "PERSON",
+      "sensitive": true
+    },
+    {
+      "text": "14 Rue Pasteur",
+      "type": "ADDRESS",
+      "sensitive": true
+    },
+    {
+      "text": "35000 Rennes",
+      "type": "ADDRESS",
+      "sensitive": true
+    }
+  ],
+  "preserved_terms": [
+    "99.00 EUR"
+  ]
+}

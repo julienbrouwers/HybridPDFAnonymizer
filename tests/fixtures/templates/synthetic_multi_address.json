@@ -1,0 +1,24 @@
+{
+  "template_name": "synthetic_multi_address",
+  "required_keywords": [
+    "FACTURE MULTI-ADRESSES",
+    "Adresse de livraison"
+  ],
+  "after_label_blocks": [
+    {
+      "label": "Vendu par",
+      "num_lines": 3,
+      "type": "ORG_BLOCK"
+    },
+    {
+      "label": "Adresse de facturation",
+      "num_lines": 3,
+      "type": "ADDRESS_BLOCK"
+    },
+    {
+      "label": "Adresse de livraison",
+      "num_lines": 3,
+      "type": "ADDRESS_BLOCK"
+    }
+  ]
+}

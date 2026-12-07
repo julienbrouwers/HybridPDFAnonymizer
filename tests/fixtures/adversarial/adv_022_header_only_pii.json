@@ -1,0 +1,33 @@
+{
+  "id": "adv_022",
+  "slug": "header_only_pii",
+  "document": "adv_022_header_only_pii.pdf",
+  "scanned": false,
+  "note": "",
+  "expected_entities": [
+    {
+      "text": "Sophie Moreau",
+      "type": "PERSON",
+      "sensitive": true
+    },
+    {
+      "text": "06 11 22 33 44",
+      "type": "PHONE",
+      "sensitive": true
+    },
+    {
+      "text": "sophie@beta.test",
+      "type": "EMAIL",
+      "sensitive": true
+    },
+    {
+      "text": "#FA900022",
+      "type": "INVOICE_ID",
+      "sensitive": true
+    }
+  ],
+  "preserved_terms": [
+    "Routeur Pro",
+    "120.00 EUR"
+  ]
+}

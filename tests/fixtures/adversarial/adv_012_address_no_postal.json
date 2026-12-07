@@ -1,0 +1,27 @@
+{
+  "id": "adv_012",
+  "slug": "address_no_postal",
+  "document": "adv_012_address_no_postal.pdf",
+  "scanned": false,
+  "note": "",
+  "expected_entities": [
+    {
+      "text": "#FA900012",
+      "type": "INVOICE_ID",
+      "sensitive": true
+    },
+    {
+      "text": "Emma Laurent",
+      "type": "PERSON",
+      "sensitive": true
+    },
+    {
+      "text": "Chemin des Vignes, Lausanne",
+      "type": "ADDRESS",
+      "sensitive": true
+    }
+  ],
+  "preserved_terms": [
+    "210.00 EUR"
+  ]
+}

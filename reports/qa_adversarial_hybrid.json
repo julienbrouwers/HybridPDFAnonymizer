@@ -1,0 +1,2195 @@
+{
+  "suite": "adversarial",
+  "use_llm": true,
+  "count": 50,
+  "pass": 44,
+  "partial_pass": 5,
+  "fail": 1,
+  "roundtrip_ok": 49,
+  "tp": 196,
+  "fp_preserved": 2,
+  "fn_leaks": 11,
+  "recall": 0.9469,
+  "precision_vs_preserved": 0.9899,
+  "f1": 0.9679,
+  "per_category": {
+    "INVOICE_ID": {
+      "tp": 50,
+      "fn": 1,
+      "recall": 0.9804
+    },
+    "PERSON": {
+      "tp": 42,
+      "fn": 4,
+      "recall": 0.913
+    },
+    "ADDRESS": {
+      "tp": 19,
+      "fn": 2,
+      "recall": 0.9048
+    },
+    "ORG": {
+      "tp": 30,
+      "fn": 0,
+      "recall": 1.0
+    },
+    "EMAIL": {
+      "tp": 26,
+      "fn": 0,
+      "recall": 1.0
+    },
+    "VAT_ID": {
+      "tp": 2,
+      "fn": 0,
+      "recall": 1.0
+    },
+    "PHONE": {
+      "tp": 23,
+      "fn": 3,
+      "recall": 0.8846
+    },
+    "SIRET": {
+      "tp": 1,
+      "fn": 0,
+      "recall": 1.0
+    },
+    "ORDER_ID": {
+      "tp": 2,
+      "fn": 0,
+      "recall": 1.0
+    },
+    "PAYMENT_REF": {
+      "tp": 1,
+      "fn": 0,
+      "recall": 1.0
+    }
+  },
+  "results": [
+    {
+      "document": "adv_001_compound_name.pdf",
+      "scanned": false,
+      "mode": "llm:qwen3.5:4b",
+      "llm_json_valid": true,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PERSON": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ADDRESS": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 8.616,
+        "regex": 0.725,
+        "tpl_match": 0.571,
+        "tpl_mask": 0.0,
+        "llm": 7787.747,
+        "total": 7797.659
+      }
+    },
+    {
+      "document": "adv_002_name_like_company.pdf",
+      "scanned": false,
+      "mode": "llm:qwen3.5:4b",
+      "llm_json_valid": true,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PERSON": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORG": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 5.426,
+        "regex": 0.145,
+        "tpl_match": 1.274,
+        "tpl_mask": 0.0,
+        "llm": 5253.177,
+        "total": 5260.023
+      }
+    },
+    {
+      "document": "adv_003_product_like_person.pdf",
+      "scanned": false,
+      "mode": "llm:qwen3.5:4b",
+      "llm_json_valid": true,
+      "status": "PARTIAL PASS",
+      "roundtrip": true,
+      "tp": 2,
+      "fp": 2,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [
+        "Fauteuil Ergonomique Jean-Paul",
+        "Module Claire-Vue Pro"
+      ],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PERSON": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 4.594,
+        "regex": 0.114,
+        "tpl_match": 1.151,
+        "tpl_mask": 0.0,
+        "llm": 7129.156,
+        "total": 7135.015
+      }
+    },
+    {
+      "document": "adv_004_accented_chars.pdf",
+      "scanned": false,
+      "mode": "llm:qwen3.5:4b",
+      "llm_json_valid": true,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PERSON": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        "ADDRESS": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 5.407,
+        "regex": 0.124,
+        "tpl_match": 1.178,
+        "tpl_mask": 0.0,
+        "llm": 8723.795,
+        "total": 8730.504
+      }
+    },
+    {
+      "document": "adv_005_special_chars_org.pdf",
+      "scanned": false,
+      "mode": "llm:qwen3.5:4b",
+      "llm_json_valid": true,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORG": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 6.974,
+        "regex": 0.121,
+        "tpl_match": 1.563,
+        "tpl_mask": 0.0,
+        "llm": 6637.291,
+        "total": 6645.948
+      }
+    },
+    {
+      "document": "adv_006_ambiguous_commercial.pdf",
+      "scanned": false,
+      "mode": "llm:qwen3.5:4b",
+      "llm_json_valid": true,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORG": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 5.591,
+        "regex": 0.16,
+        "tpl_match": 1.46,
+        "tpl_mask": 0.0,
+        "llm": 5258.218,
+        "total": 5265.429
+      }
+    },
+    {
+      "document": "adv_007_multiple_people_block.pdf",
+      "scanned": false,
+      "mode": "llm:qwen3.5:4b",
+      "llm_json_valid": true,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 6,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PERSON": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0
+        },
+        "ADDRESS": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 5.275,
+        "regex": 0.083,
+        "tpl_match": 0.989,
+        "tpl_mask": 0.0,
+        "llm": 8194.098,
+        "total": 8200.445
+      }
+    },
+    {
+      "document": "adv_008_repeated_mixed_case.pdf",
+      "scanned": false,
+      "mode": "llm:qwen3.5:4b",
+      "llm_json_valid": true,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PERSON": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        "ADDRESS": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 3.387,
+        "regex": 0.076,
+        "tpl_match": 0.948,
+        "tpl_mask": 0.0,
+        "llm": 8947.08,
+        "total": 8951.492
+      }
+    },
+    {
+      "document": "adv_009_unlabelled_sensitive.pdf",
+      "scanned": false,
+      "mode": "llm:qwen3.5:4b",
+      "llm_json_valid": true,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "PERSON": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ADDRESS": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 4.197,
+        "regex": 0.17,
+        "tpl_match": 1.182,
+        "tpl_mask": 0.0,
+        "llm": 6756.369,
+        "total": 6761.918
+      }
+    },
+    {
+      "document": "adv_010_common_first_last.pdf",
+      "scanned": false,
+      "mode": "llm:qwen3.5:4b",
+      "llm_json_valid": true,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PERSON": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ADDRESS": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 5.064,
+        "regex": 0.122,
+        "tpl_match": 1.216,
+        "tpl_mask": 0.0,
+        "llm": 5638.697,
+        "total": 5645.101
+      }
+    },
+    {
+      "document": "adv_011_multiline_address.pdf",
+      "scanned": false,
+      "mode": "llm:qwen3.5:4b",
+      "llm_json_valid": true,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PERSON": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ADDRESS": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 28.157,
+        "regex": 0.122,
+        "tpl_match": 1.181,
+        "tpl_mask": 0.0,
+        "llm": 10153.777,
+        "total": 10183.237
+      }
+    },
+    {
+      "document": "adv_012_address_no_postal.pdf",
+      "scanned": false,
+      "mode": "llm:qwen3.5:4b",
+      "llm_json_valid": true,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PERSON": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ADDRESS": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 9.376,
+        "regex": 0.108,
+        "tpl_match": 2.288,
+        "tpl_mask": 0.0,
+        "llm": 7264.975,
+        "total": 7276.747
+      }
+    },
+    {
+      "document": "adv_013_intl_address_uk.pdf",
+      "scanned": false,
+      "mode": "llm:qwen3.5:4b",
+      "llm_json_valid": true,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PERSON": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ADDRESS": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 31.983,
+        "regex": 0.088,
+        "tpl_match": 1.124,
+        "tpl_mask": 0.0,
+        "llm": 7563.697,
+        "total": 7596.892
+      }
+    },
+    {
+      "document": "adv_014_intl_address_de.pdf",
+      "scanned": false,
+      "mode": "llm:qwen3.5:4b",
+      "llm_json_valid": true,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORG": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ADDRESS": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "VAT_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 3.558,
+        "regex": 0.091,
+        "tpl_match": 0.846,
+        "tpl_mask": 0.0,
+        "llm": 7249.684,
+        "total": 7254.18
+      }
+    },
+    {
+      "document": "adv_015_unusual_legal_forms.pdf",
+      "scanned": false,
+      "mode": "llm:qwen3.5:4b",
+      "llm_json_valid": true,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORG": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 3.638,
+        "regex": 0.062,
+        "tpl_match": 0.821,
+        "tpl_mask": 0.0,
+        "llm": 7871.082,
+        "total": 7875.603
+      }
+    },
+    {
+      "document": "adv_016_intl_phone_uk.pdf",
+      "scanned": false,
+      "mode": "llm:qwen3.5:4b",
+      "llm_json_valid": true,
+      "status": "PARTIAL PASS",
+      "roundtrip": true,
+      "tp": 2,
+      "fp": 0,
+      "fn": 1,
+      "leaks": [
+        {
+          "text": "+44 20 7946 0958",
+          "type": "PHONE",
+          "sensitive": true
+        }
+      ],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PERSON": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        }
+      },
+      "timings_ms": {
+        "load": 5.542,
+        "regex": 0.395,
+        "tpl_match": 2.18,
+        "tpl_mask": 0.0,
+        "llm": 3353.853,
+        "total": 3361.97
+      }
+    },
+    {
+      "document": "adv_017_intl_phone_be_de.pdf",
+      "scanned": false,
+      "mode": "llm:qwen3.5:4b",
+      "llm_json_valid": true,
+      "status": "PARTIAL PASS",
+      "roundtrip": true,
+      "tp": 1,
+      "fp": 0,
+      "fn": 2,
+      "leaks": [
+        {
+          "text": "+32 2 555 12 34",
+          "type": "PHONE",
+          "sensitive": true
+        },
+        {
+          "text": "+49 30 901820",
+          "type": "PHONE",
+          "sensitive": true
+        }
+      ],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        }
+      },
+      "timings_ms": {
+        "load": 3.753,
+        "regex": 0.09,
+        "tpl_match": 0.979,
+        "tpl_mask": 0.0,
+        "llm": 2450.699,
+        "total": 2455.52
+      }
+    },
+    {
+      "document": "adv_018_email_plus_sub.pdf",
+      "scanned": false,
+      "mode": "llm:qwen3.5:4b",
+      "llm_json_valid": true,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 4.616,
+        "regex": 0.122,
+        "tpl_match": 1.229,
+        "tpl_mask": 0.0,
+        "llm": 2343.656,
+        "total": 2349.623
+      }
+    },
+    {
+      "document": "adv_019_phone_dots_dashes.pdf",
+      "scanned": false,
+      "mode": "llm:qwen3.5:4b",
+      "llm_json_valid": true,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 4.322,
+        "regex": 0.105,
+        "tpl_match": 1.031,
+        "tpl_mask": 0.0,
+        "llm": 2278.906,
+        "total": 2284.364
+      }
+    },
+    {
+      "document": "adv_020_vat_and_siret_compact.pdf",
+      "scanned": false,
+      "mode": "llm:qwen3.5:4b",
+      "llm_json_valid": true,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "SIRET": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "VAT_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 6.002,
+        "regex": 0.184,
+        "tpl_match": 1.479,
+        "tpl_mask": 0.0,
+        "llm": 2208.366,
+        "total": 2216.03
+      }
+    },
+    {
+      "document": "adv_021_footer_only_pii.pdf",
+      "scanned": false,
+      "mode": "llm:qwen3.5:4b",
+      "llm_json_valid": true,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORG": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PERSON": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 3.42,
+        "regex": 0.087,
+        "tpl_match": 0.833,
+        "tpl_mask": 0.0,
+        "llm": 4452.992,
+        "total": 4457.332
+      }
+    },
+    {
+      "document": "adv_022_header_only_pii.pdf",
+      "scanned": false,
+      "mode": "llm:qwen3.5:4b",
+      "llm_json_valid": true,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "PERSON": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 5.131,
+        "regex": 0.104,
+        "tpl_match": 1.199,
+        "tpl_mask": 0.0,
+        "llm": 3716.645,
+        "total": 3723.079
+      }
+    },
+    {
+      "document": "adv_023_last_page_pii.pdf",
+      "scanned": false,
+      "mode": "llm:qwen3.5:4b",
+      "llm_json_valid": true,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PERSON": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ADDRESS": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 6.379,
+        "regex": 0.114,
+        "tpl_match": 1.073,
+        "tpl_mask": 0.0,
+        "llm": 5854.178,
+        "total": 5861.744
+      }
+    },
+    {
+      "document": "adv_024_multi_invoices_one_pdf.pdf",
+      "scanned": false,
+      "mode": "llm:qwen3.5:4b",
+      "llm_json_valid": true,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        "PERSON": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 3.634,
+        "regex": 0.08,
+        "tpl_match": 0.988,
+        "tpl_mask": 0.0,
+        "llm": 4633.017,
+        "total": 4637.719
+      }
+    },
+    {
+      "document": "adv_025_tabs_multiple_spaces.pdf",
+      "scanned": false,
+      "mode": "llm:qwen3.5:4b",
+      "llm_json_valid": true,
+      "status": "PARTIAL PASS",
+      "roundtrip": true,
+      "tp": 1,
+      "fp": 0,
+      "fn": 2,
+      "leaks": [
+        {
+          "text": "Paul   Dupont",
+          "type": "PERSON",
+          "sensitive": true
+        },
+        {
+          "text": "69001   Lyon",
+          "type": "ADDRESS",
+          "sensitive": true
+        }
+      ],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PERSON": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "ADDRESS": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        }
+      },
+      "timings_ms": {
+        "load": 29.376,
+        "regex": 0.109,
+        "tpl_match": 1.159,
+        "tpl_mask": 0.0,
+        "llm": 5472.636,
+        "total": 5503.281
+      }
+    },
+    {
+      "document": "adv_026_unexpected_linebreaks.pdf",
+      "scanned": false,
+      "mode": "llm:qwen3.5:4b",
+      "llm_json_valid": true,
+      "status": "PARTIAL PASS",
+      "roundtrip": true,
+      "tp": 1,
+      "fp": 0,
+      "fn": 2,
+      "leaks": [
+        {
+          "text": "Nadia",
+          "type": "PERSON",
+          "sensitive": true
+        },
+        {
+          "text": "Lefebvre",
+          "type": "PERSON",
+          "sensitive": true
+        }
+      ],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PERSON": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        }
+      },
+      "timings_ms": {
+        "load": 4.866,
+        "regex": 0.109,
+        "tpl_match": 1.13,
+        "tpl_mask": 0.0,
+        "llm": 5582.698,
+        "total": 5588.803
+      }
+    },
+    {
+      "document": "adv_027_preexisting_placeholders.pdf",
+      "scanned": false,
+      "mode": "llm:qwen3.5:4b",
+      "llm_json_valid": true,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PERSON": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 6.771,
+        "regex": 0.126,
+        "tpl_match": 1.448,
+        "tpl_mask": 0.0,
+        "llm": 3493.982,
+        "total": 3502.328
+      }
+    },
+    {
+      "document": "adv_028_partially_masked_values.pdf",
+      "scanned": false,
+      "mode": "llm:qwen3.5:4b",
+      "llm_json_valid": true,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 3.613,
+        "regex": 0.089,
+        "tpl_match": 0.998,
+        "tpl_mask": 0.0,
+        "llm": 2216.157,
+        "total": 2220.857
+      }
+    },
+    {
+      "document": "adv_029_order_id_variations.pdf",
+      "scanned": false,
+      "mode": "llm:qwen3.5:4b",
+      "llm_json_valid": true,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORDER_ID": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 3.881,
+        "regex": 0.088,
+        "tpl_match": 0.9,
+        "tpl_mask": 0.0,
+        "llm": 2214.594,
+        "total": 2219.463
+      }
+    },
+    {
+      "document": "adv_030_payment_ref_newline.pdf",
+      "scanned": false,
+      "mode": "llm:qwen3.5:4b",
+      "llm_json_valid": true,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PAYMENT_REF": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PERSON": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 4.634,
+        "regex": 0.115,
+        "tpl_match": 1.125,
+        "tpl_mask": 0.0,
+        "llm": 3190.265,
+        "total": 3196.139
+      }
+    },
+    {
+      "document": "adv_031_edge_case_31.pdf",
+      "scanned": false,
+      "mode": "llm:qwen3.5:4b",
+      "llm_json_valid": true,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PERSON": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORG": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 51.753,
+        "regex": 0.095,
+        "tpl_match": 0.908,
+        "tpl_mask": 0.0,
+        "llm": 5272.806,
+        "total": 5325.561
+      }
+    },
+    {
+      "document": "adv_032_edge_case_32.pdf",
+      "scanned": false,
+      "mode": "llm:qwen3.5:4b",
+      "llm_json_valid": true,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PERSON": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORG": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 4.372,
+        "regex": 0.147,
+        "tpl_match": 1.087,
+        "tpl_mask": 0.0,
+        "llm": 4956.442,
+        "total": 4962.047
+      }
+    },
+    {
+      "document": "adv_033_edge_case_33.pdf",
+      "scanned": false,
+      "mode": "llm:qwen3.5:4b",
+      "llm_json_valid": true,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PERSON": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORG": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 23.19,
+        "regex": 0.097,
+        "tpl_match": 0.957,
+        "tpl_mask": 0.0,
+        "llm": 27023.591,
+        "total": 27047.835
+      }
+    },
+    {
+      "document": "adv_034_edge_case_34.pdf",
+      "scanned": false,
+      "mode": "llm:qwen3.5:4b",
+      "llm_json_valid": true,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PERSON": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORG": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 4.078,
+        "regex": 0.122,
+        "tpl_match": 0.972,
+        "tpl_mask": 0.0,
+        "llm": 4562.135,
+        "total": 4567.307
+      }
+    },
+    {
+      "document": "adv_035_edge_case_35.pdf",
+      "scanned": false,
+      "mode": "llm:qwen3.5:4b",
+      "llm_json_valid": true,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PERSON": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORG": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 3.085,
+        "regex": 0.081,
+        "tpl_match": 0.787,
+        "tpl_mask": 0.0,
+        "llm": 4602.061,
+        "total": 4606.014
+      }
+    },
+    {
+      "document": "adv_036_edge_case_36.pdf",
+      "scanned": false,
+      "mode": "llm:qwen3.5:4b",
+      "llm_json_valid": true,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PERSON": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORG": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 4.75,
+        "regex": 0.15,
+        "tpl_match": 1.107,
+        "tpl_mask": 0.0,
+        "llm": 4757.722,
+        "total": 4763.729
+      }
+    },
+    {
+      "document": "adv_037_edge_case_37.pdf",
+      "scanned": false,
+      "mode": "llm:qwen3.5:4b",
+      "llm_json_valid": true,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PERSON": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORG": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 3.054,
+        "regex": 0.076,
+        "tpl_match": 0.697,
+        "tpl_mask": 0.0,
+        "llm": 4524.06,
+        "total": 4527.887
+      }
+    },
+    {
+      "document": "adv_038_edge_case_38.pdf",
+      "scanned": false,
+      "mode": "llm:qwen3.5:4b",
+      "llm_json_valid": true,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PERSON": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORG": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 3.222,
+        "regex": 0.09,
+        "tpl_match": 0.828,
+        "tpl_mask": 0.0,
+        "llm": 4448.619,
+        "total": 4452.76
+      }
+    },
+    {
+      "document": "adv_039_edge_case_39.pdf",
+      "scanned": false,
+      "mode": "llm:qwen3.5:4b",
+      "llm_json_valid": true,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PERSON": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORG": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 31.405,
+        "regex": 0.081,
+        "tpl_match": 0.819,
+        "tpl_mask": 0.0,
+        "llm": 4594.715,
+        "total": 4627.02
+      }
+    },
+    {
+      "document": "adv_040_edge_case_40.pdf",
+      "scanned": false,
+      "mode": "llm:qwen3.5:4b",
+      "llm_json_valid": true,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PERSON": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORG": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 3.681,
+        "regex": 0.09,
+        "tpl_match": 0.713,
+        "tpl_mask": 0.0,
+        "llm": 4440.142,
+        "total": 4444.626
+      }
+    },
+    {
+      "document": "adv_041_edge_case_41.pdf",
+      "scanned": false,
+      "mode": "llm:qwen3.5:4b",
+      "llm_json_valid": true,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PERSON": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORG": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 40.101,
+        "regex": 0.127,
+        "tpl_match": 0.994,
+        "tpl_mask": 0.0,
+        "llm": 4574.099,
+        "total": 4615.321
+      }
+    },
+    {
+      "document": "adv_042_edge_case_42.pdf",
+      "scanned": false,
+      "mode": "llm:qwen3.5:4b",
+      "llm_json_valid": true,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PERSON": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORG": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 3.211,
+        "regex": 0.096,
+        "tpl_match": 0.788,
+        "tpl_mask": 0.0,
+        "llm": 4583.109,
+        "total": 4587.203
+      }
+    },
+    {
+      "document": "adv_043_edge_case_43.pdf",
+      "scanned": false,
+      "mode": "llm:qwen3.5:4b",
+      "llm_json_valid": true,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PERSON": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORG": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 3.726,
+        "regex": 0.086,
+        "tpl_match": 0.829,
+        "tpl_mask": 0.0,
+        "llm": 5157.947,
+        "total": 5162.588
+      }
+    },
+    {
+      "document": "adv_044_edge_case_44.pdf",
+      "scanned": false,
+      "mode": "llm:qwen3.5:4b",
+      "llm_json_valid": true,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PERSON": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORG": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 3.869,
+        "regex": 0.118,
+        "tpl_match": 0.843,
+        "tpl_mask": 0.0,
+        "llm": 5166.838,
+        "total": 5171.669
+      }
+    },
+    {
+      "document": "adv_045_edge_case_45.pdf",
+      "scanned": false,
+      "mode": "llm:qwen3.5:4b",
+      "llm_json_valid": true,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PERSON": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORG": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 4.351,
+        "regex": 0.131,
+        "tpl_match": 1.088,
+        "tpl_mask": 0.0,
+        "llm": 4837.2,
+        "total": 4842.771
+      }
+    },
+    {
+      "document": "adv_046_edge_case_46.pdf",
+      "scanned": false,
+      "mode": "llm:qwen3.5:4b",
+      "llm_json_valid": true,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PERSON": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORG": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 4.236,
+        "regex": 0.122,
+        "tpl_match": 0.928,
+        "tpl_mask": 0.0,
+        "llm": 5289.228,
+        "total": 5294.514
+      }
+    },
+    {
+      "document": "adv_047_edge_case_47.pdf",
+      "scanned": false,
+      "mode": "llm:qwen3.5:4b",
+      "llm_json_valid": true,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PERSON": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORG": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 4.418,
+        "regex": 0.119,
+        "tpl_match": 1.07,
+        "tpl_mask": 0.0,
+        "llm": 4734.669,
+        "total": 4740.277
+      }
+    },
+    {
+      "document": "adv_048_edge_case_48.pdf",
+      "scanned": false,
+      "mode": "llm:qwen3.5:4b",
+      "llm_json_valid": true,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PERSON": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORG": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 14.238,
+        "regex": 0.097,
+        "tpl_match": 0.826,
+        "tpl_mask": 0.0,
+        "llm": 4947.628,
+        "total": 4962.788
+      }
+    },
+    {
+      "document": "adv_049_edge_case_49.pdf",
+      "scanned": false,
+      "mode": "llm:qwen3.5:4b",
+      "llm_json_valid": true,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PERSON": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORG": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 5.101,
+        "regex": 0.168,
+        "tpl_match": 1.261,
+        "tpl_mask": 0.0,
+        "llm": 4892.79,
+        "total": 4899.32
+      }
+    },
+    {
+      "document": "adv_050_scanned_image_only.pdf",
+      "scanned": true,
+      "mode": "empty_text_no_ocr",
+      "status": "FAIL",
+      "roundtrip": false,
+      "tp": 0,
+      "fp": 0,
+      "fn": 4,
+      "leaks": [
+        {
+          "text": "#FA900050",
+          "type": "INVOICE_ID",
+          "sensitive": true
+        },
+        {
+          "text": "Jean-Luc Picard",
+          "type": "PERSON",
+          "sensitive": true
+        },
+        {
+          "text": "10 Rue Spatiale",
+          "type": "ADDRESS",
+          "sensitive": true
+        },
+        {
+          "text": "75001 Paris",
+          "type": "ADDRESS",
+          "sensitive": true
+        }
+      ],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "PERSON": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "ADDRESS": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        }
+      },
+      "timings_ms": {
+        "load": 155.884,
+        "regex": 0.0,
+        "tpl": 0.0,
+        "llm": 0.0,
+        "total": 155.884
+      }
+    }
+  ]
+}

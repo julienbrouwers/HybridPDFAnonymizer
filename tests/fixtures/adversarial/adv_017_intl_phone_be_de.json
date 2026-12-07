@@ -1,0 +1,27 @@
+{
+  "id": "adv_017",
+  "slug": "intl_phone_be_de",
+  "document": "adv_017_intl_phone_be_de.pdf",
+  "scanned": false,
+  "note": "",
+  "expected_entities": [
+    {
+      "text": "FAC-2026-917",
+      "type": "INVOICE_ID",
+      "sensitive": true
+    },
+    {
+      "text": "+32 2 555 12 34",
+      "type": "PHONE",
+      "sensitive": true
+    },
+    {
+      "text": "+49 30 901820",
+      "type": "PHONE",
+      "sensitive": true
+    }
+  ],
+  "preserved_terms": [
+    "130.00 EUR"
+  ]
+}

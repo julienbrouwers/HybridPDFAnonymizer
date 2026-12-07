@@ -1,0 +1,24 @@
+{
+  "id": "adv_003",
+  "slug": "product_like_person",
+  "document": "adv_003_product_like_person.pdf",
+  "scanned": false,
+  "note": "",
+  "expected_entities": [
+    {
+      "text": "FAC-2026-903",
+      "type": "INVOICE_ID",
+      "sensitive": true
+    },
+    {
+      "text": "Claire Petit",
+      "type": "PERSON",
+      "sensitive": true
+    }
+  ],
+  "preserved_terms": [
+    "Fauteuil Ergonomique Jean-Paul",
+    "Module Claire-Vue Pro",
+    "599.00 EUR"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "adv_021",
+  "slug": "footer_only_pii",
+  "document": "adv_021_footer_only_pii.pdf",
+  "scanned": false,
+  "note": "",
+  "expected_entities": [
+    {
+      "text": "FAC-2026-921",
+      "type": "INVOICE_ID",
+      "sensitive": true
+    },
+    {
+      "text": "Alpha Conseil SAS",
+      "type": "ORG",
+      "sensitive": true
+    },
+    {
+      "text": "Marc Robert",
+      "type": "PERSON",
+      "sensitive": true
+    },
+    {
+      "text": "marc@alpha.test",
+      "type": "EMAIL",
+      "sensitive": true
+    },
+    {
+      "text": "06 99 88 77 66",
+      "type": "PHONE",
+      "sensitive": true
+    }
+  ],
+  "preserved_terms": [
+    "Audit Cloud",
+    "800.00 EUR",
+    "20 %"
+  ]
+}

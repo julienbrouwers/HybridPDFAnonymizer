@@ -1,0 +1,34 @@
+{
+  "id": "adv_001",
+  "slug": "compound_name",
+  "document": "adv_001_compound_name.pdf",
+  "scanned": false,
+  "note": "",
+  "expected_entities": [
+    {
+      "text": "FAC-2026-901",
+      "type": "INVOICE_ID",
+      "sensitive": true
+    },
+    {
+      "text": "Jean-Baptiste Moreau-Lefebvre",
+      "type": "PERSON",
+      "sensitive": true
+    },
+    {
+      "text": "12 Rue Bleue",
+      "type": "ADDRESS",
+      "sensitive": true
+    },
+    {
+      "text": "75009 Paris",
+      "type": "ADDRESS",
+      "sensitive": true
+    }
+  ],
+  "preserved_terms": [
+    "Serveur Pro",
+    "250.00 EUR",
+    "20 %"
+  ]
+}

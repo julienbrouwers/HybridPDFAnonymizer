@@ -1,0 +1,39 @@
+{
+  "id": "adv_047",
+  "slug": "edge_case_47",
+  "document": "adv_047_edge_case_47.pdf",
+  "scanned": false,
+  "note": "",
+  "expected_entities": [
+    {
+      "text": "FAC-2026-947",
+      "type": "INVOICE_ID",
+      "sensitive": true
+    },
+    {
+      "text": "ANTOINE MERCIER",
+      "type": "PERSON",
+      "sensitive": true
+    },
+    {
+      "text": "Orion Data Ltd.",
+      "type": "ORG",
+      "sensitive": true
+    },
+    {
+      "text": "billing47@vendor-47.test",
+      "type": "EMAIL",
+      "sensitive": true
+    },
+    {
+      "text": "06 47 57 67 77",
+      "type": "PHONE",
+      "sensitive": true
+    }
+  ],
+  "preserved_terms": [
+    "Support Niveau 2",
+    "450.00 EUR",
+    "20 %"
+  ]
+}

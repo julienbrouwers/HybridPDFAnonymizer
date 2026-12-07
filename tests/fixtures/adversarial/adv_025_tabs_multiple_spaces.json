@@ -1,0 +1,27 @@
+{
+  "id": "adv_025",
+  "slug": "tabs_multiple_spaces",
+  "document": "adv_025_tabs_multiple_spaces.pdf",
+  "scanned": false,
+  "note": "",
+  "expected_entities": [
+    {
+      "text": "FAC-2026-925",
+      "type": "INVOICE_ID",
+      "sensitive": true
+    },
+    {
+      "text": "Paul   Dupont",
+      "type": "PERSON",
+      "sensitive": true
+    },
+    {
+      "text": "69001   Lyon",
+      "type": "ADDRESS",
+      "sensitive": true
+    }
+  ],
+  "preserved_terms": [
+    "199.00 EUR"
+  ]
+}

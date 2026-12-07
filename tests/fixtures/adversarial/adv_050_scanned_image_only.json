@@ -1,0 +1,32 @@
+{
+  "id": "adv_050",
+  "slug": "scanned_image_only",
+  "document": "adv_050_scanned_image_only.pdf",
+  "scanned": true,
+  "note": "Image-only PDF without text layer; tests explicit OCR limitation.",
+  "expected_entities": [
+    {
+      "text": "#FA900050",
+      "type": "INVOICE_ID",
+      "sensitive": true
+    },
+    {
+      "text": "Jean-Luc Picard",
+      "type": "PERSON",
+      "sensitive": true
+    },
+    {
+      "text": "10 Rue Spatiale",
+      "type": "ADDRESS",
+      "sensitive": true
+    },
+    {
+      "text": "75001 Paris",
+      "type": "ADDRESS",
+      "sensitive": true
+    }
+  ],
+  "preserved_terms": [
+    "999.00 EUR"
+  ]
+}

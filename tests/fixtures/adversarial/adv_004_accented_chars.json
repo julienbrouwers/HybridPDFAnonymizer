@@ -1,0 +1,38 @@
+{
+  "id": "adv_004",
+  "slug": "accented_chars",
+  "document": "adv_004_accented_chars.pdf",
+  "scanned": false,
+  "note": "",
+  "expected_entities": [
+    {
+      "text": "#FA900004",
+      "type": "INVOICE_ID",
+      "sensitive": true
+    },
+    {
+      "text": "Éléonore Château-Gérard",
+      "type": "PERSON",
+      "sensitive": true
+    },
+    {
+      "text": "François-Xavier Noël",
+      "type": "PERSON",
+      "sensitive": true
+    },
+    {
+      "text": "Allée des Chênes",
+      "type": "ADDRESS",
+      "sensitive": true
+    },
+    {
+      "text": "69003 Lyon",
+      "type": "ADDRESS",
+      "sensitive": true
+    }
+  ],
+  "preserved_terms": [
+    "Formation",
+    "320.00 EUR"
+  ]
+}

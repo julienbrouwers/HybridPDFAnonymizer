@@ -1,0 +1,27 @@
+{
+  "id": "adv_005",
+  "slug": "special_chars_org",
+  "document": "adv_005_special_chars_org.pdf",
+  "scanned": false,
+  "note": "",
+  "expected_entities": [
+    {
+      "text": "FAC-2026-905",
+      "type": "INVOICE_ID",
+      "sensitive": true
+    },
+    {
+      "text": "O'Connor & Sons Ltd.",
+      "type": "ORG",
+      "sensitive": true
+    },
+    {
+      "text": "Société L'Étoile SAS",
+      "type": "ORG",
+      "sensitive": true
+    }
+  ],
+  "preserved_terms": [
+    "150.00 EUR"
+  ]
+}

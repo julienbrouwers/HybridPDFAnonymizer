@@ -1,0 +1,40 @@
+{
+  "id": "adv_034",
+  "slug": "edge_case_34",
+  "document": "adv_034_edge_case_34.pdf",
+  "scanned": false,
+  "note": "",
+  "expected_entities": [
+    {
+      "text": "FAC-2026-934",
+      "type": "INVOICE_ID",
+      "sensitive": true
+    },
+    {
+      "text": "Nicolas Faure",
+      "type": "PERSON",
+      "sensitive": true
+    },
+    {
+      "text": "Apex Tech B.V.",
+      "type": "ORG",
+      "sensitive": true
+    },
+    {
+      "text": "billing34@vendor-34.test",
+      "type": "EMAIL",
+      "sensitive": true
+    },
+    {
+      "text": "06 34 44 54 64",
+      "type": "PHONE",
+      "sensitive": true
+    }
+  ],
+  "preserved_terms": [
+    "29/02/2024",
+    "Spectromètre X-34",
+    "14,327.89 EUR",
+    "20 %"
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "document": "invoice_014.pdf",
+  "category": "multi_address",
+  "pages": 1,
+  "expected_entities": [
+    {
+      "text": "Sophie Bernard",
+      "type": "PERSON",
+      "sensitive": true
+    },
+    {
+      "text": "EuroTech Logistics GmbH",
+      "type": "ORG",
+      "sensitive": true
+    },
+    {
+      "text": "15 Place de la Gare",
+      "type": "ADDRESS",
+      "sensitive": true
+    },
+    {
+      "text": "31000 Toulouse",
+      "type": "ADDRESS",
+      "sensitive": true
+    },
+    {
+      "text": "sophie.bernard14@example-corp.test",
+      "type": "EMAIL",
+      "sensitive": true
+    },
+    {
+      "text": "06 24 34 44 54",
+      "type": "PHONE",
+      "sensitive": true
+    },
+    {
+      "text": "FAC-2026-014",
+      "type": "INVOICE_ID",
+      "sensitive": true
+    },
+    {
+      "text": "CMD200014",
+      "type": "ORDER_ID",
+      "sensitive": true
+    },
+    {
+      "text": "FR10000238",
+      "type": "VAT_ID",
+      "sensitive": true
+    },
+    {
+      "text": "812 345 114 00024",
+      "type": "SIRET",
+      "sensitive": true
+    },
+    {
+      "text": "PAYREF014XYZ987654",
+      "type": "PAYMENT_REF",
+      "sensitive": true
+    },
+    {
+      "text": "Thomas Laurent",
+      "type": "PERSON",
+      "sensitive": true
+    },
+    {
+      "text": "55 Rue Nationale",
+      "type": "ADDRESS",
+      "sensitive": true
+    },
+    {
+      "text": "13001 Marseille",
+      "type": "ADDRESS",
+      "sensitive": true
+    }
+  ],
+  "preserved_terms": [
+    "REF-412",
+    "Maintenance Serveur Annuelle",
+    "300.00 EUR",
+    "5.5 %",
+    "316.50 EUR",
+    "1",
+    "15/06/2026"
+  ],
+  "validation": {
+    "missing_entities_in_extracted_text": [],
+    "missing_preserved_in_extracted_text": [],
+    "valid": true
+  }
+}

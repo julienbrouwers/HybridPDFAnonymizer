@@ -1,0 +1,76 @@
+{
+  "document": "invoice_029.pdf",
+  "category": "layout_linebreaks",
+  "pages": 1,
+  "expected_entities": [
+    {
+      "text": "Thomas Simon",
+      "type": "PERSON",
+      "sensitive": true
+    },
+    {
+      "text": "Nordic Trade B.V.",
+      "type": "ORG",
+      "sensitive": true
+    },
+    {
+      "text": "7 Allée des Chênes",
+      "type": "ADDRESS",
+      "sensitive": true
+    },
+    {
+      "text": "06000 Nice",
+      "type": "ADDRESS",
+      "sensitive": true
+    },
+    {
+      "text": "thomas.simon29@example-corp.test",
+      "type": "EMAIL",
+      "sensitive": true
+    },
+    {
+      "text": "06 39 49 59 69",
+      "type": "PHONE",
+      "sensitive": true
+    },
+    {
+      "text": "#FA100029",
+      "type": "INVOICE_ID",
+      "sensitive": true
+    },
+    {
+      "text": "403-1000029-2000029",
+      "type": "ORDER_ID",
+      "sensitive": true
+    },
+    {
+      "text": "FR10000493",
+      "type": "VAT_ID",
+      "sensitive": true
+    },
+    {
+      "text": "812 345 129 00039",
+      "type": "SIRET",
+      "sensitive": true
+    },
+    {
+      "text": "PAYREF029XYZ987654",
+      "type": "PAYMENT_REF",
+      "sensitive": true
+    }
+  ],
+  "preserved_terms": [
+    "REF-412",
+    "Maintenance Serveur Annuelle",
+    "300.00 EUR",
+    "5.5 %",
+    "316.50 EUR",
+    "1",
+    "02/03/2026"
+  ],
+  "validation": {
+    "missing_entities_in_extracted_text": [],
+    "missing_preserved_in_extracted_text": [],
+    "valid": true
+  }
+}

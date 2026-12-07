@@ -1,0 +1,39 @@
+{
+  "id": "adv_039",
+  "slug": "edge_case_39",
+  "document": "adv_039_edge_case_39.pdf",
+  "scanned": false,
+  "note": "",
+  "expected_entities": [
+    {
+      "text": "FAC-2026-939",
+      "type": "INVOICE_ID",
+      "sensitive": true
+    },
+    {
+      "text": "NICOLAS FAURE",
+      "type": "PERSON",
+      "sensitive": true
+    },
+    {
+      "text": "Apex Tech B.V.",
+      "type": "ORG",
+      "sensitive": true
+    },
+    {
+      "text": "billing39@vendor-39.test",
+      "type": "EMAIL",
+      "sensitive": true
+    },
+    {
+      "text": "06 39 49 59 69",
+      "type": "PHONE",
+      "sensitive": true
+    }
+  ],
+  "preserved_terms": [
+    "Support Niveau 2",
+    "450.00 EUR",
+    "20 %"
+  ]
+}

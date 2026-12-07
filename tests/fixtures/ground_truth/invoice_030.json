@@ -1,0 +1,76 @@
+{
+  "document": "invoice_030.pdf",
+  "category": "layout_linebreaks",
+  "pages": 1,
+  "expected_entities": [
+    {
+      "text": "Julie Dupont",
+      "type": "PERSON",
+      "sensitive": true
+    },
+    {
+      "text": "Horizon Industrie SAS",
+      "type": "ORG",
+      "sensitive": true
+    },
+    {
+      "text": "31 Cours Lafayette",
+      "type": "ADDRESS",
+      "sensitive": true
+    },
+    {
+      "text": "13001 Marseille",
+      "type": "ADDRESS",
+      "sensitive": true
+    },
+    {
+      "text": "julie.dupont30@example-corp.test",
+      "type": "EMAIL",
+      "sensitive": true
+    },
+    {
+      "text": "06 40 50 60 70",
+      "type": "PHONE",
+      "sensitive": true
+    },
+    {
+      "text": "FAC-2026-030",
+      "type": "INVOICE_ID",
+      "sensitive": true
+    },
+    {
+      "text": "CMD200030",
+      "type": "ORDER_ID",
+      "sensitive": true
+    },
+    {
+      "text": "LU20000390",
+      "type": "VAT_ID",
+      "sensitive": true
+    },
+    {
+      "text": "812 345 130 00040",
+      "type": "SIRET",
+      "sensitive": true
+    },
+    {
+      "text": "PAYREF030XYZ987654",
+      "type": "PAYMENT_REF",
+      "sensitive": true
+    }
+  ],
+  "preserved_terms": [
+    "REF-518",
+    "Formation Python Interne",
+    "600.00 EUR",
+    "20 %",
+    "720.00 EUR",
+    "3",
+    "03/04/2026"
+  ],
+  "validation": {
+    "missing_entities_in_extracted_text": [],
+    "missing_preserved_in_extracted_text": [],
+    "valid": true
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "adv_019",
+  "slug": "phone_dots_dashes",
+  "document": "adv_019_phone_dots_dashes.pdf",
+  "scanned": false,
+  "note": "",
+  "expected_entities": [
+    {
+      "text": "FAC-2026-919",
+      "type": "INVOICE_ID",
+      "sensitive": true
+    },
+    {
+      "text": "06.12.34.56.78",
+      "type": "PHONE",
+      "sensitive": true
+    },
+    {
+      "text": "01-42-68-55-10",
+      "type": "PHONE",
+      "sensitive": true
+    }
+  ],
+  "preserved_terms": [
+    "70.00 EUR"
+  ]
+}

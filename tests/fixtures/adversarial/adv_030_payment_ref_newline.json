@@ -1,0 +1,27 @@
+{
+  "id": "adv_030",
+  "slug": "payment_ref_newline",
+  "document": "adv_030_payment_ref_newline.pdf",
+  "scanned": false,
+  "note": "",
+  "expected_entities": [
+    {
+      "text": "#FA900030",
+      "type": "INVOICE_ID",
+      "sensitive": true
+    },
+    {
+      "text": "ABC123456789XYZ",
+      "type": "PAYMENT_REF",
+      "sensitive": true
+    },
+    {
+      "text": "Emma Simon",
+      "type": "PERSON",
+      "sensitive": true
+    }
+  ],
+  "preserved_terms": [
+    "88.00 EUR"
+  ]
+}

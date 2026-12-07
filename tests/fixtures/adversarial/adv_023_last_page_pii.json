@@ -1,0 +1,38 @@
+{
+  "id": "adv_023",
+  "slug": "last_page_pii",
+  "document": "adv_023_last_page_pii.pdf",
+  "scanned": false,
+  "note": "",
+  "expected_entities": [
+    {
+      "text": "FAC-2026-923",
+      "type": "INVOICE_ID",
+      "sensitive": true
+    },
+    {
+      "text": "Luc Petit",
+      "type": "PERSON",
+      "sensitive": true
+    },
+    {
+      "text": "8 Rue Neuve",
+      "type": "ADDRESS",
+      "sensitive": true
+    },
+    {
+      "text": "31000 Toulouse",
+      "type": "ADDRESS",
+      "sensitive": true
+    },
+    {
+      "text": "luc@test.fr",
+      "type": "EMAIL",
+      "sensitive": true
+    }
+  ],
+  "preserved_terms": [
+    "100.00 EUR",
+    "200.00 EUR"
+  ]
+}

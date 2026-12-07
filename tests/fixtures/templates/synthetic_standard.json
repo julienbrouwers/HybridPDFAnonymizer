@@ -1,0 +1,19 @@
+{
+  "template_name": "synthetic_standard",
+  "required_keywords": [
+    "FACTURE STANDARD",
+    "Client facturé"
+  ],
+  "after_label_blocks": [
+    {
+      "label": "Émetteur",
+      "num_lines": 1,
+      "type": "ORG_BLOCK"
+    },
+    {
+      "label": "Client facturé",
+      "num_lines": 3,
+      "type": "ADDRESS_BLOCK"
+    }
+  ]
+}

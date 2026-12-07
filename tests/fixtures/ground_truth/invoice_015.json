@@ -1,0 +1,91 @@
+{
+  "document": "invoice_015.pdf",
+  "category": "multi_address",
+  "pages": 1,
+  "expected_entities": [
+    {
+      "text": "Luc Moreau",
+      "type": "PERSON",
+      "sensitive": true
+    },
+    {
+      "text": "Alpine Services S.à r.l.",
+      "type": "ORG",
+      "sensitive": true
+    },
+    {
+      "text": "42 Rue de la République",
+      "type": "ADDRESS",
+      "sensitive": true
+    },
+    {
+      "text": "44000 Nantes",
+      "type": "ADDRESS",
+      "sensitive": true
+    },
+    {
+      "text": "luc.moreau15@example-corp.test",
+      "type": "EMAIL",
+      "sensitive": true
+    },
+    {
+      "text": "06 25 35 45 55",
+      "type": "PHONE",
+      "sensitive": true
+    },
+    {
+      "text": "#FA100015",
+      "type": "INVOICE_ID",
+      "sensitive": true
+    },
+    {
+      "text": "403-1000015-2000015",
+      "type": "ORDER_ID",
+      "sensitive": true
+    },
+    {
+      "text": "LU20000195",
+      "type": "VAT_ID",
+      "sensitive": true
+    },
+    {
+      "text": "812 345 115 00025",
+      "type": "SIRET",
+      "sensitive": true
+    },
+    {
+      "text": "PAYREF015XYZ987654",
+      "type": "PAYMENT_REF",
+      "sensitive": true
+    },
+    {
+      "text": "Julie Simon",
+      "type": "PERSON",
+      "sensitive": true
+    },
+    {
+      "text": "7 Allée des Chênes",
+      "type": "ADDRESS",
+      "sensitive": true
+    },
+    {
+      "text": "59000 Lille",
+      "type": "ADDRESS",
+      "sensitive": true
+    }
+  ],
+  "preserved_terms": [
+    "REF-518",
+    "Formation Python Interne",
+    "600.00 EUR",
+    "20 %",
+    "720.00 EUR",
+    "3",
+    "16/07/2026"
+  ],
+  "validation": {
+    "missing_entities_in_extracted_text": [],
+    "missing_preserved_in_extracted_text": [],
+    "valid": true
+  }
+}

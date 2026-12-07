@@ -1,0 +1,27 @@
+{
+  "id": "adv_013",
+  "slug": "intl_address_uk",
+  "document": "adv_013_intl_address_uk.pdf",
+  "scanned": false,
+  "note": "",
+  "expected_entities": [
+    {
+      "text": "FAC-2026-913",
+      "type": "INVOICE_ID",
+      "sensitive": true
+    },
+    {
+      "text": "Oliver Smith",
+      "type": "PERSON",
+      "sensitive": true
+    },
+    {
+      "text": "221B Baker Street",
+      "type": "ADDRESS",
+      "sensitive": true
+    }
+  ],
+  "preserved_terms": [
+    "300.00 GBP"
+  ]
+}

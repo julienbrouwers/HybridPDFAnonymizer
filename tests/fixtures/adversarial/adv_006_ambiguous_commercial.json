@@ -1,0 +1,29 @@
+{
+  "id": "adv_006",
+  "slug": "ambiguous_commercial",
+  "document": "adv_006_ambiguous_commercial.pdf",
+  "scanned": false,
+  "note": "",
+  "expected_entities": [
+    {
+      "text": "#FA900006",
+      "type": "INVOICE_ID",
+      "sensitive": true
+    },
+    {
+      "text": "Total Energie Audit SAS",
+      "type": "ORG",
+      "sensitive": true
+    },
+    {
+      "text": "Blanc Matériaux SARL",
+      "type": "ORG",
+      "sensitive": true
+    }
+  ],
+  "preserved_terms": [
+    "100.00 EUR",
+    "20 %",
+    "120.00 EUR"
+  ]
+}

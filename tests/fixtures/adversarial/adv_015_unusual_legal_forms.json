@@ -1,0 +1,37 @@
+{
+  "id": "adv_015",
+  "slug": "unusual_legal_forms",
+  "document": "adv_015_unusual_legal_forms.pdf",
+  "scanned": false,
+  "note": "",
+  "expected_entities": [
+    {
+      "text": "FAC-2026-915",
+      "type": "INVOICE_ID",
+      "sensitive": true
+    },
+    {
+      "text": "SCI Les Oliviers",
+      "type": "ORG",
+      "sensitive": true
+    },
+    {
+      "text": "EURL TechSud",
+      "type": "ORG",
+      "sensitive": true
+    },
+    {
+      "text": "Nordic Oy",
+      "type": "ORG",
+      "sensitive": true
+    },
+    {
+      "text": "Iberica S.L.",
+      "type": "ORG",
+      "sensitive": true
+    }
+  ],
+  "preserved_terms": [
+    "500.00 EUR"
+  ]
+}

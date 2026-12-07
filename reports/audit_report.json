@@ -1,0 +1,230 @@
+{
+  "campaign_date": "2026-12-07",
+  "repo_commit": "39fa2e7",
+  "environment": {
+    "python": "3.14.0",
+    "os": "Windows-11-10.0.26300-SP0",
+    "ollama": "ollama version is 0.40.18",
+    "model": "qwen3.5:4b",
+    "num_ctx": 4096,
+    "ollama_ps": "NAME          ID              SIZE      PROCESSOR          CONTEXT    RUNNER      UNTIL              \nqwen3.5:4b    d8b0f5e9760c    3.2 GB    31%/69% CPU/GPU    4096       llamacpp    4 minutes from now"
+  },
+  "dataset": {
+    "total_pdfs": 30,
+    "total_pages": 33,
+    "total_expected_entities": 358,
+    "invalid_ground_truth_docs": [],
+    "by_category_counts": {
+      "simple": 10,
+      "multi_address": 5,
+      "mixed_case": 5,
+      "legal_forms": 3,
+      "marketplace_multipage": 3,
+      "unlabelled_header": 2,
+      "layout_linebreaks": 2
+    }
+  },
+  "synthetic_deterministic": {
+    "count": 30,
+    "pass": 15,
+    "partial_pass": 15,
+    "fail": 0,
+    "roundtrip_ok": 30,
+    "tp": 285,
+    "fp_preserved": 0,
+    "fn_leaks": 73,
+    "recall": 0.7961,
+    "precision_vs_preserved": 1.0,
+    "f1": 0.8865
+  },
+  "synthetic_hybrid": {
+    "count": 30,
+    "pass": 28,
+    "partial_pass": 2,
+    "fail": 0,
+    "roundtrip_ok": 30,
+    "tp": 355,
+    "fp_preserved": 0,
+    "fn_leaks": 3,
+    "recall": 0.9916,
+    "precision_vs_preserved": 1.0,
+    "f1": 0.9958,
+    "per_category": {
+      "PERSON": {
+        "tp": 40,
+        "fn": 0,
+        "recall": 1.0
+      },
+      "ORG": {
+        "tp": 32,
+        "fn": 1,
+        "recall": 0.9697
+      },
+      "ADDRESS": {
+        "tp": 73,
+        "fn": 2,
+        "recall": 0.9733
+      },
+      "EMAIL": {
+        "tp": 30,
+        "fn": 0,
+        "recall": 1.0
+      },
+      "PHONE": {
+        "tp": 30,
+        "fn": 0,
+        "recall": 1.0
+      },
+      "INVOICE_ID": {
+        "tp": 30,
+        "fn": 0,
+        "recall": 1.0
+      },
+      "ORDER_ID": {
+        "tp": 30,
+        "fn": 0,
+        "recall": 1.0
+      },
+      "VAT_ID": {
+        "tp": 30,
+        "fn": 0,
+        "recall": 1.0
+      },
+      "SIRET": {
+        "tp": 30,
+        "fn": 0,
+        "recall": 1.0
+      },
+      "PAYMENT_REF": {
+        "tp": 30,
+        "fn": 0,
+        "recall": 1.0
+      }
+    }
+  },
+  "adversarial_deterministic": {
+    "count": 50,
+    "pass": 5,
+    "partial_pass": 44,
+    "fail": 1,
+    "roundtrip_ok": 49,
+    "tp": 105,
+    "fp_preserved": 0,
+    "fn_leaks": 102,
+    "recall": 0.5072,
+    "precision_vs_preserved": 1.0,
+    "f1": 0.6731
+  },
+  "adversarial_hybrid": {
+    "count": 50,
+    "pass": 44,
+    "partial_pass": 5,
+    "fail": 1,
+    "roundtrip_ok": 49,
+    "tp": 196,
+    "fp_preserved": 2,
+    "fn_leaks": 11,
+    "recall": 0.9469,
+    "precision_vs_preserved": 0.9899,
+    "f1": 0.9679,
+    "per_category": {
+      "INVOICE_ID": {
+        "tp": 50,
+        "fn": 1,
+        "recall": 0.9804
+      },
+      "PERSON": {
+        "tp": 42,
+        "fn": 4,
+        "recall": 0.913
+      },
+      "ADDRESS": {
+        "tp": 19,
+        "fn": 2,
+        "recall": 0.9048
+      },
+      "ORG": {
+        "tp": 30,
+        "fn": 0,
+        "recall": 1.0
+      },
+      "EMAIL": {
+        "tp": 26,
+        "fn": 0,
+        "recall": 1.0
+      },
+      "VAT_ID": {
+        "tp": 2,
+        "fn": 0,
+        "recall": 1.0
+      },
+      "PHONE": {
+        "tp": 23,
+        "fn": 3,
+        "recall": 0.8846
+      },
+      "SIRET": {
+        "tp": 1,
+        "fn": 0,
+        "recall": 1.0
+      },
+      "ORDER_ID": {
+        "tp": 2,
+        "fn": 0,
+        "recall": 1.0
+      },
+      "PAYMENT_REF": {
+        "tp": 1,
+        "fn": 0,
+        "recall": 1.0
+      }
+    }
+  },
+  "benchmarks": {
+    "timestamp": "2026-12-07 16:06:52",
+    "python_version": "3.14.0",
+    "os": "Windows-11-10.0.26300-SP0",
+    "ollama_version": "ollama version is 0.40.18",
+    "model": "qwen3.5:4b",
+    "num_ctx": 4096,
+    "ollama_ps": "NAME          ID              SIZE      PROCESSOR          CONTEXT    RUNNER      UNTIL              \nqwen3.5:4b    d8b0f5e9760c    3.2 GB    31%/69% CPU/GPU    4096       llamacpp    4 minutes from now",
+    "deterministic_python_10x": {
+      "n": 10,
+      "mean_ms": 3.52,
+      "p50_ms": 2.58,
+      "p95_ms": 11.14,
+      "min_ms": 2.37,
+      "max_ms": 11.14
+    },
+    "deterministic_breakdown_mean_ms": {
+      "load_pdf": 3.1,
+      "regex": 0.233,
+      "template_plus_deanonymize": 0.185
+    },
+    "qwen_cold_start_ms": 24422.57,
+    "qwen_cold_tokens": 544,
+    "qwen_warm_10x": {
+      "n": 10,
+      "mean_ms": 12258.05,
+      "p50_ms": 12410.41,
+      "p95_ms": 13216.61,
+      "min_ms": 11057.51,
+      "max_ms": 13216.61
+    },
+    "qwen_warm_mean_tokens": 544.0,
+    "hybrid_50_50_10x": {
+      "n": 10,
+      "mean_ms": 9013.94,
+      "p50_ms": 8100.4,
+      "p95_ms": 20744.71,
+      "min_ms": 3.74,
+      "max_ms": 20744.71
+    }
+  },
+  "pytest": {
+    "deterministic_cmd": "pytest -m \"not llm\"",
+    "deterministic_result": "13 passed, 1 deselected in 1.51s",
+    "full_cmd": "pytest -v",
+    "full_result": "14 passed in 48.05s"
+  }
+}

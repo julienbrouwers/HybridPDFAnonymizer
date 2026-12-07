@@ -1,0 +1,24 @@
+{
+  "id": "adv_028",
+  "slug": "partially_masked_values",
+  "document": "adv_028_partially_masked_values.pdf",
+  "scanned": false,
+  "note": "",
+  "expected_entities": [
+    {
+      "text": "#FA900028",
+      "type": "INVOICE_ID",
+      "sensitive": true
+    },
+    {
+      "text": "claire.moreau@test.fr",
+      "type": "EMAIL",
+      "sensitive": true
+    }
+  ],
+  "preserved_terms": [
+    "J*** D*****",
+    "****-****-****-1234",
+    "65.00 EUR"
+  ]
+}

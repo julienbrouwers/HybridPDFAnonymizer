@@ -1,0 +1,15 @@
+{
+  "total_pdfs": 30,
+  "total_pages": 33,
+  "total_expected_entities": 358,
+  "invalid_ground_truth_docs": [],
+  "by_category_counts": {
+    "simple": 10,
+    "multi_address": 5,
+    "mixed_case": 5,
+    "legal_forms": 3,
+    "marketplace_multipage": 3,
+    "unlabelled_header": 2,
+    "layout_linebreaks": 2
+  }
+}

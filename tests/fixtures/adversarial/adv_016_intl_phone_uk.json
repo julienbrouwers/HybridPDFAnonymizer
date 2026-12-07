@@ -1,0 +1,27 @@
+{
+  "id": "adv_016",
+  "slug": "intl_phone_uk",
+  "document": "adv_016_intl_phone_uk.pdf",
+  "scanned": false,
+  "note": "",
+  "expected_entities": [
+    {
+      "text": "#FA900016",
+      "type": "INVOICE_ID",
+      "sensitive": true
+    },
+    {
+      "text": "Paul Simon",
+      "type": "PERSON",
+      "sensitive": true
+    },
+    {
+      "text": "+44 20 7946 0958",
+      "type": "PHONE",
+      "sensitive": true
+    }
+  ],
+  "preserved_terms": [
+    "90.00 EUR"
+  ]
+}

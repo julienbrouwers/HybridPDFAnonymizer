@@ -1,0 +1,76 @@
+{
+  "document": "invoice_025.pdf",
+  "category": "marketplace_multipage",
+  "pages": 2,
+  "expected_entities": [
+    {
+      "text": "Luc Moreau",
+      "type": "PERSON",
+      "sensitive": true
+    },
+    {
+      "text": "Alpine Services S.à r.l.",
+      "type": "ORG",
+      "sensitive": true
+    },
+    {
+      "text": "42 Rue de la République",
+      "type": "ADDRESS",
+      "sensitive": true
+    },
+    {
+      "text": "44000 Nantes",
+      "type": "ADDRESS",
+      "sensitive": true
+    },
+    {
+      "text": "luc.moreau25@example-corp.test",
+      "type": "EMAIL",
+      "sensitive": true
+    },
+    {
+      "text": "06 35 45 55 65",
+      "type": "PHONE",
+      "sensitive": true
+    },
+    {
+      "text": "#FA100025",
+      "type": "INVOICE_ID",
+      "sensitive": true
+    },
+    {
+      "text": "403-1000025-2000025",
+      "type": "ORDER_ID",
+      "sensitive": true
+    },
+    {
+      "text": "FR10000425",
+      "type": "VAT_ID",
+      "sensitive": true
+    },
+    {
+      "text": "812 345 125 00035",
+      "type": "SIRET",
+      "sensitive": true
+    },
+    {
+      "text": "PAYREF025XYZ987654",
+      "type": "PAYMENT_REF",
+      "sensitive": true
+    }
+  ],
+  "preserved_terms": [
+    "REF-518",
+    "Formation Python Interne",
+    "600.00 EUR",
+    "20 %",
+    "720.00 EUR",
+    "3",
+    "26/08/2026"
+  ],
+  "validation": {
+    "missing_entities_in_extracted_text": [],
+    "missing_preserved_in_extracted_text": [],
+    "valid": true
+  }
+}

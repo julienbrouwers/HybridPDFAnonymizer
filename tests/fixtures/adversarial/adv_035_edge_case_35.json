@@ -1,0 +1,39 @@
+{
+  "id": "adv_035",
+  "slug": "edge_case_35",
+  "document": "adv_035_edge_case_35.pdf",
+  "scanned": false,
+  "note": "",
+  "expected_entities": [
+    {
+      "text": "FAC-2026-935",
+      "type": "INVOICE_ID",
+      "sensitive": true
+    },
+    {
+      "text": "HENRI LEFÈVRE",
+      "type": "PERSON",
+      "sensitive": true
+    },
+    {
+      "text": "Delta Sys SAS",
+      "type": "ORG",
+      "sensitive": true
+    },
+    {
+      "text": "billing35@vendor-35.test",
+      "type": "EMAIL",
+      "sensitive": true
+    },
+    {
+      "text": "06 35 45 55 65",
+      "type": "PHONE",
+      "sensitive": true
+    }
+  ],
+  "preserved_terms": [
+    "Support Niveau 2",
+    "450.00 EUR",
+    "20 %"
+  ]
+}

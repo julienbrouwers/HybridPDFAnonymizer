@@ -1,0 +1,76 @@
+{
+  "document": "invoice_027.pdf",
+  "category": "unlabelled_header",
+  "pages": 1,
+  "expected_entities": [
+    {
+      "text": "Paul Martin",
+      "type": "PERSON",
+      "sensitive": true
+    },
+    {
+      "text": "Delta Conseil SAS",
+      "type": "ORG",
+      "sensitive": true
+    },
+    {
+      "text": "19 Avenue Jean Jaurès",
+      "type": "ADDRESS",
+      "sensitive": true
+    },
+    {
+      "text": "33000 Bordeaux",
+      "type": "ADDRESS",
+      "sensitive": true
+    },
+    {
+      "text": "paul.martin27@example-corp.test",
+      "type": "EMAIL",
+      "sensitive": true
+    },
+    {
+      "text": "06 37 47 57 67",
+      "type": "PHONE",
+      "sensitive": true
+    },
+    {
+      "text": "#FA100027",
+      "type": "INVOICE_ID",
+      "sensitive": true
+    },
+    {
+      "text": "403-1000027-2000027",
+      "type": "ORDER_ID",
+      "sensitive": true
+    },
+    {
+      "text": "LU20000351",
+      "type": "VAT_ID",
+      "sensitive": true
+    },
+    {
+      "text": "812 345 127 00037",
+      "type": "SIRET",
+      "sensitive": true
+    },
+    {
+      "text": "PAYREF027XYZ987654",
+      "type": "PAYMENT_REF",
+      "sensitive": true
+    }
+  ],
+  "preserved_terms": [
+    "REF-204",
+    "Module Sauvegarde Chiffree",
+    "85.50 EUR",
+    "20 %",
+    "102.60 EUR",
+    "2",
+    "28/01/2026"
+  ],
+  "validation": {
+    "missing_entities_in_extracted_text": [],
+    "missing_preserved_in_extracted_text": [],
+    "valid": true
+  }
+}

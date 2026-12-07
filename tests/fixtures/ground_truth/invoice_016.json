@@ -1,0 +1,86 @@
+{
+  "document": "invoice_016.pdf",
+  "category": "mixed_case",
+  "pages": 1,
+  "expected_entities": [
+    {
+      "text": "Nadia Michel",
+      "type": "PERSON",
+      "sensitive": true
+    },
+    {
+      "text": "BrightWare Ltd.",
+      "type": "ORG",
+      "sensitive": true
+    },
+    {
+      "text": "3 Impasse Pasteur",
+      "type": "ADDRESS",
+      "sensitive": true
+    },
+    {
+      "text": "75011 Paris",
+      "type": "ADDRESS",
+      "sensitive": true
+    },
+    {
+      "text": "nadia.michel16@example-corp.test",
+      "type": "EMAIL",
+      "sensitive": true
+    },
+    {
+      "text": "06 26 36 46 56",
+      "type": "PHONE",
+      "sensitive": true
+    },
+    {
+      "text": "FAC-2026-016",
+      "type": "INVOICE_ID",
+      "sensitive": true
+    },
+    {
+      "text": "CMD200016",
+      "type": "ORDER_ID",
+      "sensitive": true
+    },
+    {
+      "text": "FR10000272",
+      "type": "VAT_ID",
+      "sensitive": true
+    },
+    {
+      "text": "812 345 116 00026",
+      "type": "SIRET",
+      "sensitive": true
+    },
+    {
+      "text": "PAYREF016XYZ987654",
+      "type": "PAYMENT_REF",
+      "sensitive": true
+    },
+    {
+      "text": "NADIA MICHEL",
+      "type": "PERSON",
+      "sensitive": true
+    },
+    {
+      "text": "3 impasse pasteur",
+      "type": "ADDRESS",
+      "sensitive": true
+    }
+  ],
+  "preserved_terms": [
+    "REF-101",
+    "Licence Logiciel Gestion",
+    "120.00 EUR",
+    "20 %",
+    "144.00 EUR",
+    "1",
+    "17/08/2026"
+  ],
+  "validation": {
+    "missing_entities_in_extracted_text": [],
+    "missing_preserved_in_extracted_text": [],
+    "valid": true
+  }
+}

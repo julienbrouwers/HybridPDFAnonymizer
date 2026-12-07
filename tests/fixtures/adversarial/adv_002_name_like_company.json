@@ -1,0 +1,32 @@
+{
+  "id": "adv_002",
+  "slug": "name_like_company",
+  "document": "adv_002_name_like_company.pdf",
+  "scanned": false,
+  "note": "",
+  "expected_entities": [
+    {
+      "text": "#FA900002",
+      "type": "INVOICE_ID",
+      "sensitive": true
+    },
+    {
+      "text": "Marc Martin",
+      "type": "PERSON",
+      "sensitive": true
+    },
+    {
+      "text": "Martin & Fils SARL",
+      "type": "ORG",
+      "sensitive": true
+    },
+    {
+      "text": "contact@martin-fils.test",
+      "type": "EMAIL",
+      "sensitive": true
+    }
+  ],
+  "preserved_terms": [
+    "400.00 EUR"
+  ]
+}

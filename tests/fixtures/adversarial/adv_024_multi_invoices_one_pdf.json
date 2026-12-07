@@ -1,0 +1,33 @@
+{
+  "id": "adv_024",
+  "slug": "multi_invoices_one_pdf",
+  "document": "adv_024_multi_invoices_one_pdf.pdf",
+  "scanned": false,
+  "note": "",
+  "expected_entities": [
+    {
+      "text": "#FA900024",
+      "type": "INVOICE_ID",
+      "sensitive": true
+    },
+    {
+      "text": "Claire Bernard",
+      "type": "PERSON",
+      "sensitive": true
+    },
+    {
+      "text": "#FA900025",
+      "type": "INVOICE_ID",
+      "sensitive": true
+    },
+    {
+      "text": "Marc Simon",
+      "type": "PERSON",
+      "sensitive": true
+    }
+  ],
+  "preserved_terms": [
+    "50.00 EUR",
+    "75.00 EUR"
+  ]
+}

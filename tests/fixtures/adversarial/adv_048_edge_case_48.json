@@ -1,0 +1,40 @@
+{
+  "id": "adv_048",
+  "slug": "edge_case_48",
+  "document": "adv_048_edge_case_48.pdf",
+  "scanned": false,
+  "note": "",
+  "expected_entities": [
+    {
+      "text": "FAC-2026-948",
+      "type": "INVOICE_ID",
+      "sensitive": true
+    },
+    {
+      "text": "Chloé Garnier",
+      "type": "PERSON",
+      "sensitive": true
+    },
+    {
+      "text": "Vega Conseil GmbH",
+      "type": "ORG",
+      "sensitive": true
+    },
+    {
+      "text": "billing48@vendor-48.test",
+      "type": "EMAIL",
+      "sensitive": true
+    },
+    {
+      "text": "06 48 58 68 78",
+      "type": "PHONE",
+      "sensitive": true
+    }
+  ],
+  "preserved_terms": [
+    "29/02/2024",
+    "Spectromètre X-48",
+    "14,327.89 EUR",
+    "20 %"
+  ]
+}

@@ -1,0 +1,2687 @@
+{
+  "suite": "adversarial",
+  "use_llm": false,
+  "count": 50,
+  "pass": 5,
+  "partial_pass": 44,
+  "fail": 1,
+  "roundtrip_ok": 49,
+  "tp": 105,
+  "fp_preserved": 0,
+  "fn_leaks": 102,
+  "recall": 0.5072,
+  "precision_vs_preserved": 1.0,
+  "f1": 0.6731,
+  "per_category": {
+    "INVOICE_ID": {
+      "tp": 50,
+      "fn": 1,
+      "recall": 0.9804
+    },
+    "PERSON": {
+      "tp": 0,
+      "fn": 46,
+      "recall": 0.0
+    },
+    "ADDRESS": {
+      "tp": 0,
+      "fn": 21,
+      "recall": 0.0
+    },
+    "ORG": {
+      "tp": 0,
+      "fn": 30,
+      "recall": 0.0
+    },
+    "EMAIL": {
+      "tp": 26,
+      "fn": 0,
+      "recall": 1.0
+    },
+    "VAT_ID": {
+      "tp": 2,
+      "fn": 0,
+      "recall": 1.0
+    },
+    "PHONE": {
+      "tp": 23,
+      "fn": 3,
+      "recall": 0.8846
+    },
+    "SIRET": {
+      "tp": 1,
+      "fn": 0,
+      "recall": 1.0
+    },
+    "ORDER_ID": {
+      "tp": 2,
+      "fn": 0,
+      "recall": 1.0
+    },
+    "PAYMENT_REF": {
+      "tp": 1,
+      "fn": 0,
+      "recall": 1.0
+    }
+  },
+  "results": [
+    {
+      "document": "adv_001_compound_name.pdf",
+      "scanned": false,
+      "mode": "regex_only",
+      "llm_json_valid": null,
+      "status": "PARTIAL PASS",
+      "roundtrip": true,
+      "tp": 1,
+      "fp": 0,
+      "fn": 3,
+      "leaks": [
+        {
+          "text": "Jean-Baptiste Moreau-Lefebvre",
+          "type": "PERSON",
+          "sensitive": true
+        },
+        {
+          "text": "12 Rue Bleue",
+          "type": "ADDRESS",
+          "sensitive": true
+        },
+        {
+          "text": "75009 Paris",
+          "type": "ADDRESS",
+          "sensitive": true
+        }
+      ],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PERSON": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "ADDRESS": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        }
+      },
+      "timings_ms": {
+        "load": 16.225,
+        "regex": 0.603,
+        "tpl_match": 0.639,
+        "tpl_mask": 0.0,
+        "llm": 0.0,
+        "total": 17.467
+      }
+    },
+    {
+      "document": "adv_002_name_like_company.pdf",
+      "scanned": false,
+      "mode": "regex_only",
+      "llm_json_valid": null,
+      "status": "PARTIAL PASS",
+      "roundtrip": true,
+      "tp": 2,
+      "fp": 0,
+      "fn": 2,
+      "leaks": [
+        {
+          "text": "Marc Martin",
+          "type": "PERSON",
+          "sensitive": true
+        },
+        {
+          "text": "Martin & Fils SARL",
+          "type": "ORG",
+          "sensitive": true
+        }
+      ],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PERSON": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "ORG": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 11.033,
+        "regex": 0.044,
+        "tpl_match": 0.617,
+        "tpl_mask": 0.0,
+        "llm": 0.0,
+        "total": 11.695
+      }
+    },
+    {
+      "document": "adv_003_product_like_person.pdf",
+      "scanned": false,
+      "mode": "regex_only",
+      "llm_json_valid": null,
+      "status": "PARTIAL PASS",
+      "roundtrip": true,
+      "tp": 1,
+      "fp": 0,
+      "fn": 1,
+      "leaks": [
+        {
+          "text": "Claire Petit",
+          "type": "PERSON",
+          "sensitive": true
+        }
+      ],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PERSON": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        }
+      },
+      "timings_ms": {
+        "load": 10.382,
+        "regex": 0.042,
+        "tpl_match": 0.484,
+        "tpl_mask": 0.0,
+        "llm": 0.0,
+        "total": 10.907
+      }
+    },
+    {
+      "document": "adv_004_accented_chars.pdf",
+      "scanned": false,
+      "mode": "regex_only",
+      "llm_json_valid": null,
+      "status": "PARTIAL PASS",
+      "roundtrip": true,
+      "tp": 1,
+      "fp": 0,
+      "fn": 4,
+      "leaks": [
+        {
+          "text": "Éléonore Château-Gérard",
+          "type": "PERSON",
+          "sensitive": true
+        },
+        {
+          "text": "François-Xavier Noël",
+          "type": "PERSON",
+          "sensitive": true
+        },
+        {
+          "text": "Allée des Chênes",
+          "type": "ADDRESS",
+          "sensitive": true
+        },
+        {
+          "text": "69003 Lyon",
+          "type": "ADDRESS",
+          "sensitive": true
+        }
+      ],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PERSON": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "ADDRESS": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        }
+      },
+      "timings_ms": {
+        "load": 8.711,
+        "regex": 0.041,
+        "tpl_match": 0.519,
+        "tpl_mask": 0.0,
+        "llm": 0.0,
+        "total": 9.27
+      }
+    },
+    {
+      "document": "adv_005_special_chars_org.pdf",
+      "scanned": false,
+      "mode": "regex_only",
+      "llm_json_valid": null,
+      "status": "PARTIAL PASS",
+      "roundtrip": true,
+      "tp": 1,
+      "fp": 0,
+      "fn": 2,
+      "leaks": [
+        {
+          "text": "O'Connor & Sons Ltd.",
+          "type": "ORG",
+          "sensitive": true
+        },
+        {
+          "text": "Société L'Étoile SAS",
+          "type": "ORG",
+          "sensitive": true
+        }
+      ],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORG": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        }
+      },
+      "timings_ms": {
+        "load": 9.125,
+        "regex": 0.044,
+        "tpl_match": 0.45,
+        "tpl_mask": 0.0,
+        "llm": 0.0,
+        "total": 9.619
+      }
+    },
+    {
+      "document": "adv_006_ambiguous_commercial.pdf",
+      "scanned": false,
+      "mode": "regex_only",
+      "llm_json_valid": null,
+      "status": "PARTIAL PASS",
+      "roundtrip": true,
+      "tp": 1,
+      "fp": 0,
+      "fn": 2,
+      "leaks": [
+        {
+          "text": "Total Energie Audit SAS",
+          "type": "ORG",
+          "sensitive": true
+        },
+        {
+          "text": "Blanc Matériaux SARL",
+          "type": "ORG",
+          "sensitive": true
+        }
+      ],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORG": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        }
+      },
+      "timings_ms": {
+        "load": 10.038,
+        "regex": 0.086,
+        "tpl_match": 0.614,
+        "tpl_mask": 0.0,
+        "llm": 0.0,
+        "total": 10.738
+      }
+    },
+    {
+      "document": "adv_007_multiple_people_block.pdf",
+      "scanned": false,
+      "mode": "regex_only",
+      "llm_json_valid": null,
+      "status": "PARTIAL PASS",
+      "roundtrip": true,
+      "tp": 1,
+      "fp": 0,
+      "fn": 5,
+      "leaks": [
+        {
+          "text": "Luc Bernard",
+          "type": "PERSON",
+          "sensitive": true
+        },
+        {
+          "text": "Sophie Laurent",
+          "type": "PERSON",
+          "sensitive": true
+        },
+        {
+          "text": "Paul Simon",
+          "type": "PERSON",
+          "sensitive": true
+        },
+        {
+          "text": "14 Rue Pasteur",
+          "type": "ADDRESS",
+          "sensitive": true
+        },
+        {
+          "text": "35000 Rennes",
+          "type": "ADDRESS",
+          "sensitive": true
+        }
+      ],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PERSON": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 3
+        },
+        "ADDRESS": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        }
+      },
+      "timings_ms": {
+        "load": 7.258,
+        "regex": 0.041,
+        "tpl_match": 0.433,
+        "tpl_mask": 0.0,
+        "llm": 0.0,
+        "total": 7.732
+      }
+    },
+    {
+      "document": "adv_008_repeated_mixed_case.pdf",
+      "scanned": false,
+      "mode": "regex_only",
+      "llm_json_valid": null,
+      "status": "PARTIAL PASS",
+      "roundtrip": true,
+      "tp": 1,
+      "fp": 0,
+      "fn": 4,
+      "leaks": [
+        {
+          "text": "NADIA MOREAU",
+          "type": "PERSON",
+          "sensitive": true
+        },
+        {
+          "text": "Nadia Moreau",
+          "type": "PERSON",
+          "sensitive": true
+        },
+        {
+          "text": "5 rue victor hugo",
+          "type": "ADDRESS",
+          "sensitive": true
+        },
+        {
+          "text": "5 RUE VICTOR HUGO",
+          "type": "ADDRESS",
+          "sensitive": true
+        }
+      ],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PERSON": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "ADDRESS": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        }
+      },
+      "timings_ms": {
+        "load": 10.68,
+        "regex": 0.04,
+        "tpl_match": 0.469,
+        "tpl_mask": 0.0,
+        "llm": 0.0,
+        "total": 11.189
+      }
+    },
+    {
+      "document": "adv_009_unlabelled_sensitive.pdf",
+      "scanned": false,
+      "mode": "regex_only",
+      "llm_json_valid": null,
+      "status": "PARTIAL PASS",
+      "roundtrip": true,
+      "tp": 2,
+      "fp": 0,
+      "fn": 3,
+      "leaks": [
+        {
+          "text": "Julie Robert",
+          "type": "PERSON",
+          "sensitive": true
+        },
+        {
+          "text": "22 Avenue Gambetta",
+          "type": "ADDRESS",
+          "sensitive": true
+        },
+        {
+          "text": "33000 Bordeaux",
+          "type": "ADDRESS",
+          "sensitive": true
+        }
+      ],
+      "lost_preserved": [],
+      "per_category": {
+        "PERSON": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "ADDRESS": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 7.607,
+        "regex": 0.145,
+        "tpl_match": 0.519,
+        "tpl_mask": 0.0,
+        "llm": 0.0,
+        "total": 8.271
+      }
+    },
+    {
+      "document": "adv_010_common_first_last.pdf",
+      "scanned": false,
+      "mode": "regex_only",
+      "llm_json_valid": null,
+      "status": "PARTIAL PASS",
+      "roundtrip": true,
+      "tp": 1,
+      "fp": 0,
+      "fn": 3,
+      "leaks": [
+        {
+          "text": "France Service",
+          "type": "PERSON",
+          "sensitive": true
+        },
+        {
+          "text": "1 Place Centrale",
+          "type": "ADDRESS",
+          "sensitive": true
+        },
+        {
+          "text": "44000 Nantes",
+          "type": "ADDRESS",
+          "sensitive": true
+        }
+      ],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PERSON": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "ADDRESS": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        }
+      },
+      "timings_ms": {
+        "load": 11.711,
+        "regex": 0.038,
+        "tpl_match": 0.452,
+        "tpl_mask": 0.0,
+        "llm": 0.0,
+        "total": 12.201
+      }
+    },
+    {
+      "document": "adv_011_multiline_address.pdf",
+      "scanned": false,
+      "mode": "regex_only",
+      "llm_json_valid": null,
+      "status": "PARTIAL PASS",
+      "roundtrip": true,
+      "tp": 1,
+      "fp": 0,
+      "fn": 3,
+      "leaks": [
+        {
+          "text": "Thomas Michel",
+          "type": "PERSON",
+          "sensitive": true
+        },
+        {
+          "text": "18 Rue Carnot",
+          "type": "ADDRESS",
+          "sensitive": true
+        },
+        {
+          "text": "59000 Lille",
+          "type": "ADDRESS",
+          "sensitive": true
+        }
+      ],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PERSON": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "ADDRESS": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        }
+      },
+      "timings_ms": {
+        "load": 8.16,
+        "regex": 0.068,
+        "tpl_match": 0.728,
+        "tpl_mask": 0.0,
+        "llm": 0.0,
+        "total": 8.956
+      }
+    },
+    {
+      "document": "adv_012_address_no_postal.pdf",
+      "scanned": false,
+      "mode": "regex_only",
+      "llm_json_valid": null,
+      "status": "PARTIAL PASS",
+      "roundtrip": true,
+      "tp": 1,
+      "fp": 0,
+      "fn": 2,
+      "leaks": [
+        {
+          "text": "Emma Laurent",
+          "type": "PERSON",
+          "sensitive": true
+        },
+        {
+          "text": "Chemin des Vignes, Lausanne",
+          "type": "ADDRESS",
+          "sensitive": true
+        }
+      ],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PERSON": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "ADDRESS": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        }
+      },
+      "timings_ms": {
+        "load": 8.468,
+        "regex": 0.036,
+        "tpl_match": 0.454,
+        "tpl_mask": 0.0,
+        "llm": 0.0,
+        "total": 8.958
+      }
+    },
+    {
+      "document": "adv_013_intl_address_uk.pdf",
+      "scanned": false,
+      "mode": "regex_only",
+      "llm_json_valid": null,
+      "status": "PARTIAL PASS",
+      "roundtrip": true,
+      "tp": 1,
+      "fp": 0,
+      "fn": 2,
+      "leaks": [
+        {
+          "text": "Oliver Smith",
+          "type": "PERSON",
+          "sensitive": true
+        },
+        {
+          "text": "221B Baker Street",
+          "type": "ADDRESS",
+          "sensitive": true
+        }
+      ],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PERSON": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "ADDRESS": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        }
+      },
+      "timings_ms": {
+        "load": 9.174,
+        "regex": 0.041,
+        "tpl_match": 0.482,
+        "tpl_mask": 0.0,
+        "llm": 0.0,
+        "total": 9.697
+      }
+    },
+    {
+      "document": "adv_014_intl_address_de.pdf",
+      "scanned": false,
+      "mode": "regex_only",
+      "llm_json_valid": null,
+      "status": "PARTIAL PASS",
+      "roundtrip": true,
+      "tp": 2,
+      "fp": 0,
+      "fn": 2,
+      "leaks": [
+        {
+          "text": "Muller GmbH",
+          "type": "ORG",
+          "sensitive": true
+        },
+        {
+          "text": "Friedrichstrasse 101",
+          "type": "ADDRESS",
+          "sensitive": true
+        }
+      ],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORG": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "ADDRESS": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "VAT_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 8.904,
+        "regex": 0.044,
+        "tpl_match": 1.07,
+        "tpl_mask": 0.0,
+        "llm": 0.0,
+        "total": 10.018
+      }
+    },
+    {
+      "document": "adv_015_unusual_legal_forms.pdf",
+      "scanned": false,
+      "mode": "regex_only",
+      "llm_json_valid": null,
+      "status": "PARTIAL PASS",
+      "roundtrip": true,
+      "tp": 1,
+      "fp": 0,
+      "fn": 4,
+      "leaks": [
+        {
+          "text": "SCI Les Oliviers",
+          "type": "ORG",
+          "sensitive": true
+        },
+        {
+          "text": "EURL TechSud",
+          "type": "ORG",
+          "sensitive": true
+        },
+        {
+          "text": "Nordic Oy",
+          "type": "ORG",
+          "sensitive": true
+        },
+        {
+          "text": "Iberica S.L.",
+          "type": "ORG",
+          "sensitive": true
+        }
+      ],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORG": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 4
+        }
+      },
+      "timings_ms": {
+        "load": 8.995,
+        "regex": 0.038,
+        "tpl_match": 0.455,
+        "tpl_mask": 0.0,
+        "llm": 0.0,
+        "total": 9.488
+      }
+    },
+    {
+      "document": "adv_016_intl_phone_uk.pdf",
+      "scanned": false,
+      "mode": "regex_only",
+      "llm_json_valid": null,
+      "status": "PARTIAL PASS",
+      "roundtrip": true,
+      "tp": 1,
+      "fp": 0,
+      "fn": 2,
+      "leaks": [
+        {
+          "text": "Paul Simon",
+          "type": "PERSON",
+          "sensitive": true
+        },
+        {
+          "text": "+44 20 7946 0958",
+          "type": "PHONE",
+          "sensitive": true
+        }
+      ],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PERSON": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "PHONE": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        }
+      },
+      "timings_ms": {
+        "load": 8.305,
+        "regex": 0.036,
+        "tpl_match": 0.458,
+        "tpl_mask": 0.0,
+        "llm": 0.0,
+        "total": 8.798
+      }
+    },
+    {
+      "document": "adv_017_intl_phone_be_de.pdf",
+      "scanned": false,
+      "mode": "regex_only",
+      "llm_json_valid": null,
+      "status": "PARTIAL PASS",
+      "roundtrip": true,
+      "tp": 1,
+      "fp": 0,
+      "fn": 2,
+      "leaks": [
+        {
+          "text": "+32 2 555 12 34",
+          "type": "PHONE",
+          "sensitive": true
+        },
+        {
+          "text": "+49 30 901820",
+          "type": "PHONE",
+          "sensitive": true
+        }
+      ],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        }
+      },
+      "timings_ms": {
+        "load": 9.366,
+        "regex": 0.039,
+        "tpl_match": 0.438,
+        "tpl_mask": 0.0,
+        "llm": 0.0,
+        "total": 9.842
+      }
+    },
+    {
+      "document": "adv_018_email_plus_sub.pdf",
+      "scanned": false,
+      "mode": "regex_only",
+      "llm_json_valid": null,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 9.715,
+        "regex": 0.052,
+        "tpl_match": 0.583,
+        "tpl_mask": 0.0,
+        "llm": 0.0,
+        "total": 10.35
+      }
+    },
+    {
+      "document": "adv_019_phone_dots_dashes.pdf",
+      "scanned": false,
+      "mode": "regex_only",
+      "llm_json_valid": null,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 8.979,
+        "regex": 0.042,
+        "tpl_match": 0.516,
+        "tpl_mask": 0.0,
+        "llm": 0.0,
+        "total": 9.537
+      }
+    },
+    {
+      "document": "adv_020_vat_and_siret_compact.pdf",
+      "scanned": false,
+      "mode": "regex_only",
+      "llm_json_valid": null,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "SIRET": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "VAT_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 9.496,
+        "regex": 0.037,
+        "tpl_match": 0.452,
+        "tpl_mask": 0.0,
+        "llm": 0.0,
+        "total": 9.985
+      }
+    },
+    {
+      "document": "adv_021_footer_only_pii.pdf",
+      "scanned": false,
+      "mode": "regex_only",
+      "llm_json_valid": null,
+      "status": "PARTIAL PASS",
+      "roundtrip": true,
+      "tp": 3,
+      "fp": 0,
+      "fn": 2,
+      "leaks": [
+        {
+          "text": "Alpha Conseil SAS",
+          "type": "ORG",
+          "sensitive": true
+        },
+        {
+          "text": "Marc Robert",
+          "type": "PERSON",
+          "sensitive": true
+        }
+      ],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORG": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "PERSON": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 7.749,
+        "regex": 0.071,
+        "tpl_match": 0.46,
+        "tpl_mask": 0.0,
+        "llm": 0.0,
+        "total": 8.28
+      }
+    },
+    {
+      "document": "adv_022_header_only_pii.pdf",
+      "scanned": false,
+      "mode": "regex_only",
+      "llm_json_valid": null,
+      "status": "PARTIAL PASS",
+      "roundtrip": true,
+      "tp": 3,
+      "fp": 0,
+      "fn": 1,
+      "leaks": [
+        {
+          "text": "Sophie Moreau",
+          "type": "PERSON",
+          "sensitive": true
+        }
+      ],
+      "lost_preserved": [],
+      "per_category": {
+        "PERSON": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 9.095,
+        "regex": 0.042,
+        "tpl_match": 0.45,
+        "tpl_mask": 0.0,
+        "llm": 0.0,
+        "total": 9.587
+      }
+    },
+    {
+      "document": "adv_023_last_page_pii.pdf",
+      "scanned": false,
+      "mode": "regex_only",
+      "llm_json_valid": null,
+      "status": "PARTIAL PASS",
+      "roundtrip": true,
+      "tp": 2,
+      "fp": 0,
+      "fn": 3,
+      "leaks": [
+        {
+          "text": "Luc Petit",
+          "type": "PERSON",
+          "sensitive": true
+        },
+        {
+          "text": "8 Rue Neuve",
+          "type": "ADDRESS",
+          "sensitive": true
+        },
+        {
+          "text": "31000 Toulouse",
+          "type": "ADDRESS",
+          "sensitive": true
+        }
+      ],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PERSON": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "ADDRESS": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 8.45,
+        "regex": 0.052,
+        "tpl_match": 0.489,
+        "tpl_mask": 0.0,
+        "llm": 0.0,
+        "total": 8.991
+      }
+    },
+    {
+      "document": "adv_024_multi_invoices_one_pdf.pdf",
+      "scanned": false,
+      "mode": "regex_only",
+      "llm_json_valid": null,
+      "status": "PARTIAL PASS",
+      "roundtrip": true,
+      "tp": 2,
+      "fp": 0,
+      "fn": 2,
+      "leaks": [
+        {
+          "text": "Claire Bernard",
+          "type": "PERSON",
+          "sensitive": true
+        },
+        {
+          "text": "Marc Simon",
+          "type": "PERSON",
+          "sensitive": true
+        }
+      ],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        "PERSON": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        }
+      },
+      "timings_ms": {
+        "load": 10.371,
+        "regex": 0.042,
+        "tpl_match": 0.477,
+        "tpl_mask": 0.0,
+        "llm": 0.0,
+        "total": 10.891
+      }
+    },
+    {
+      "document": "adv_025_tabs_multiple_spaces.pdf",
+      "scanned": false,
+      "mode": "regex_only",
+      "llm_json_valid": null,
+      "status": "PARTIAL PASS",
+      "roundtrip": true,
+      "tp": 1,
+      "fp": 0,
+      "fn": 2,
+      "leaks": [
+        {
+          "text": "Paul   Dupont",
+          "type": "PERSON",
+          "sensitive": true
+        },
+        {
+          "text": "69001   Lyon",
+          "type": "ADDRESS",
+          "sensitive": true
+        }
+      ],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PERSON": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "ADDRESS": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        }
+      },
+      "timings_ms": {
+        "load": 8.974,
+        "regex": 0.042,
+        "tpl_match": 0.736,
+        "tpl_mask": 0.0,
+        "llm": 0.0,
+        "total": 9.752
+      }
+    },
+    {
+      "document": "adv_026_unexpected_linebreaks.pdf",
+      "scanned": false,
+      "mode": "regex_only",
+      "llm_json_valid": null,
+      "status": "PARTIAL PASS",
+      "roundtrip": true,
+      "tp": 1,
+      "fp": 0,
+      "fn": 2,
+      "leaks": [
+        {
+          "text": "Nadia",
+          "type": "PERSON",
+          "sensitive": true
+        },
+        {
+          "text": "Lefebvre",
+          "type": "PERSON",
+          "sensitive": true
+        }
+      ],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PERSON": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        }
+      },
+      "timings_ms": {
+        "load": 8.215,
+        "regex": 0.04,
+        "tpl_match": 0.451,
+        "tpl_mask": 0.0,
+        "llm": 0.0,
+        "total": 8.705
+      }
+    },
+    {
+      "document": "adv_027_preexisting_placeholders.pdf",
+      "scanned": false,
+      "mode": "regex_only",
+      "llm_json_valid": null,
+      "status": "PARTIAL PASS",
+      "roundtrip": true,
+      "tp": 1,
+      "fp": 0,
+      "fn": 1,
+      "leaks": [
+        {
+          "text": "Thomas Laurent",
+          "type": "PERSON",
+          "sensitive": true
+        }
+      ],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PERSON": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        }
+      },
+      "timings_ms": {
+        "load": 8.912,
+        "regex": 0.042,
+        "tpl_match": 0.559,
+        "tpl_mask": 0.0,
+        "llm": 0.0,
+        "total": 9.512
+      }
+    },
+    {
+      "document": "adv_028_partially_masked_values.pdf",
+      "scanned": false,
+      "mode": "regex_only",
+      "llm_json_valid": null,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 9.072,
+        "regex": 0.046,
+        "tpl_match": 0.475,
+        "tpl_mask": 0.0,
+        "llm": 0.0,
+        "total": 9.593
+      }
+    },
+    {
+      "document": "adv_029_order_id_variations.pdf",
+      "scanned": false,
+      "mode": "regex_only",
+      "llm_json_valid": null,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORDER_ID": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 8.526,
+        "regex": 0.042,
+        "tpl_match": 0.475,
+        "tpl_mask": 0.0,
+        "llm": 0.0,
+        "total": 9.043
+      }
+    },
+    {
+      "document": "adv_030_payment_ref_newline.pdf",
+      "scanned": false,
+      "mode": "regex_only",
+      "llm_json_valid": null,
+      "status": "PARTIAL PASS",
+      "roundtrip": true,
+      "tp": 2,
+      "fp": 0,
+      "fn": 1,
+      "leaks": [
+        {
+          "text": "Emma Simon",
+          "type": "PERSON",
+          "sensitive": true
+        }
+      ],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PAYMENT_REF": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PERSON": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        }
+      },
+      "timings_ms": {
+        "load": 8.905,
+        "regex": 0.041,
+        "tpl_match": 0.511,
+        "tpl_mask": 0.0,
+        "llm": 0.0,
+        "total": 9.458
+      }
+    },
+    {
+      "document": "adv_031_edge_case_31.pdf",
+      "scanned": false,
+      "mode": "regex_only",
+      "llm_json_valid": null,
+      "status": "PARTIAL PASS",
+      "roundtrip": true,
+      "tp": 3,
+      "fp": 0,
+      "fn": 2,
+      "leaks": [
+        {
+          "text": "CAMILLE GIRARD",
+          "type": "PERSON",
+          "sensitive": true
+        },
+        {
+          "text": "Nova Cloud SARL",
+          "type": "ORG",
+          "sensitive": true
+        }
+      ],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PERSON": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "ORG": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 9.316,
+        "regex": 0.052,
+        "tpl_match": 0.479,
+        "tpl_mask": 0.0,
+        "llm": 0.0,
+        "total": 9.848
+      }
+    },
+    {
+      "document": "adv_032_edge_case_32.pdf",
+      "scanned": false,
+      "mode": "regex_only",
+      "llm_json_valid": null,
+      "status": "PARTIAL PASS",
+      "roundtrip": true,
+      "tp": 3,
+      "fp": 0,
+      "fn": 2,
+      "leaks": [
+        {
+          "text": "Antoine Mercier",
+          "type": "PERSON",
+          "sensitive": true
+        },
+        {
+          "text": "Orion Data Ltd.",
+          "type": "ORG",
+          "sensitive": true
+        }
+      ],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PERSON": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "ORG": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 9.146,
+        "regex": 0.102,
+        "tpl_match": 0.743,
+        "tpl_mask": 0.0,
+        "llm": 0.0,
+        "total": 9.991
+      }
+    },
+    {
+      "document": "adv_033_edge_case_33.pdf",
+      "scanned": false,
+      "mode": "regex_only",
+      "llm_json_valid": null,
+      "status": "PARTIAL PASS",
+      "roundtrip": true,
+      "tp": 3,
+      "fp": 0,
+      "fn": 2,
+      "leaks": [
+        {
+          "text": "CHLOÉ GARNIER",
+          "type": "PERSON",
+          "sensitive": true
+        },
+        {
+          "text": "Vega Conseil GmbH",
+          "type": "ORG",
+          "sensitive": true
+        }
+      ],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PERSON": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "ORG": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 8.713,
+        "regex": 0.052,
+        "tpl_match": 0.485,
+        "tpl_mask": 0.0,
+        "llm": 0.0,
+        "total": 9.25
+      }
+    },
+    {
+      "document": "adv_034_edge_case_34.pdf",
+      "scanned": false,
+      "mode": "regex_only",
+      "llm_json_valid": null,
+      "status": "PARTIAL PASS",
+      "roundtrip": true,
+      "tp": 3,
+      "fp": 0,
+      "fn": 2,
+      "leaks": [
+        {
+          "text": "Nicolas Faure",
+          "type": "PERSON",
+          "sensitive": true
+        },
+        {
+          "text": "Apex Tech B.V.",
+          "type": "ORG",
+          "sensitive": true
+        }
+      ],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PERSON": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "ORG": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 11.199,
+        "regex": 0.064,
+        "tpl_match": 0.504,
+        "tpl_mask": 0.0,
+        "llm": 0.0,
+        "total": 11.767
+      }
+    },
+    {
+      "document": "adv_035_edge_case_35.pdf",
+      "scanned": false,
+      "mode": "regex_only",
+      "llm_json_valid": null,
+      "status": "PARTIAL PASS",
+      "roundtrip": true,
+      "tp": 3,
+      "fp": 0,
+      "fn": 2,
+      "leaks": [
+        {
+          "text": "HENRI LEFÈVRE",
+          "type": "PERSON",
+          "sensitive": true
+        },
+        {
+          "text": "Delta Sys SAS",
+          "type": "ORG",
+          "sensitive": true
+        }
+      ],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PERSON": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "ORG": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 19.805,
+        "regex": 0.054,
+        "tpl_match": 0.585,
+        "tpl_mask": 0.0,
+        "llm": 0.0,
+        "total": 20.444
+      }
+    },
+    {
+      "document": "adv_036_edge_case_36.pdf",
+      "scanned": false,
+      "mode": "regex_only",
+      "llm_json_valid": null,
+      "status": "PARTIAL PASS",
+      "roundtrip": true,
+      "tp": 3,
+      "fp": 0,
+      "fn": 2,
+      "leaks": [
+        {
+          "text": "Camille Girard",
+          "type": "PERSON",
+          "sensitive": true
+        },
+        {
+          "text": "Nova Cloud SARL",
+          "type": "ORG",
+          "sensitive": true
+        }
+      ],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PERSON": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "ORG": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 10.262,
+        "regex": 0.064,
+        "tpl_match": 0.517,
+        "tpl_mask": 0.0,
+        "llm": 0.0,
+        "total": 10.843
+      }
+    },
+    {
+      "document": "adv_037_edge_case_37.pdf",
+      "scanned": false,
+      "mode": "regex_only",
+      "llm_json_valid": null,
+      "status": "PARTIAL PASS",
+      "roundtrip": true,
+      "tp": 3,
+      "fp": 0,
+      "fn": 2,
+      "leaks": [
+        {
+          "text": "ANTOINE MERCIER",
+          "type": "PERSON",
+          "sensitive": true
+        },
+        {
+          "text": "Orion Data Ltd.",
+          "type": "ORG",
+          "sensitive": true
+        }
+      ],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PERSON": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "ORG": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 8.099,
+        "regex": 0.054,
+        "tpl_match": 0.687,
+        "tpl_mask": 0.0,
+        "llm": 0.0,
+        "total": 8.84
+      }
+    },
+    {
+      "document": "adv_038_edge_case_38.pdf",
+      "scanned": false,
+      "mode": "regex_only",
+      "llm_json_valid": null,
+      "status": "PARTIAL PASS",
+      "roundtrip": true,
+      "tp": 3,
+      "fp": 0,
+      "fn": 2,
+      "leaks": [
+        {
+          "text": "Chloé Garnier",
+          "type": "PERSON",
+          "sensitive": true
+        },
+        {
+          "text": "Vega Conseil GmbH",
+          "type": "ORG",
+          "sensitive": true
+        }
+      ],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PERSON": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "ORG": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 10.927,
+        "regex": 0.062,
+        "tpl_match": 0.51,
+        "tpl_mask": 0.0,
+        "llm": 0.0,
+        "total": 11.499
+      }
+    },
+    {
+      "document": "adv_039_edge_case_39.pdf",
+      "scanned": false,
+      "mode": "regex_only",
+      "llm_json_valid": null,
+      "status": "PARTIAL PASS",
+      "roundtrip": true,
+      "tp": 3,
+      "fp": 0,
+      "fn": 2,
+      "leaks": [
+        {
+          "text": "NICOLAS FAURE",
+          "type": "PERSON",
+          "sensitive": true
+        },
+        {
+          "text": "Apex Tech B.V.",
+          "type": "ORG",
+          "sensitive": true
+        }
+      ],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PERSON": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "ORG": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 8.49,
+        "regex": 0.089,
+        "tpl_match": 0.905,
+        "tpl_mask": 0.0,
+        "llm": 0.0,
+        "total": 9.484
+      }
+    },
+    {
+      "document": "adv_040_edge_case_40.pdf",
+      "scanned": false,
+      "mode": "regex_only",
+      "llm_json_valid": null,
+      "status": "PARTIAL PASS",
+      "roundtrip": true,
+      "tp": 3,
+      "fp": 0,
+      "fn": 2,
+      "leaks": [
+        {
+          "text": "Henri Lefèvre",
+          "type": "PERSON",
+          "sensitive": true
+        },
+        {
+          "text": "Delta Sys SAS",
+          "type": "ORG",
+          "sensitive": true
+        }
+      ],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PERSON": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "ORG": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 10.638,
+        "regex": 0.075,
+        "tpl_match": 0.508,
+        "tpl_mask": 0.0,
+        "llm": 0.0,
+        "total": 11.221
+      }
+    },
+    {
+      "document": "adv_041_edge_case_41.pdf",
+      "scanned": false,
+      "mode": "regex_only",
+      "llm_json_valid": null,
+      "status": "PARTIAL PASS",
+      "roundtrip": true,
+      "tp": 3,
+      "fp": 0,
+      "fn": 2,
+      "leaks": [
+        {
+          "text": "CAMILLE GIRARD",
+          "type": "PERSON",
+          "sensitive": true
+        },
+        {
+          "text": "Nova Cloud SARL",
+          "type": "ORG",
+          "sensitive": true
+        }
+      ],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PERSON": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "ORG": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 13.561,
+        "regex": 0.063,
+        "tpl_match": 0.587,
+        "tpl_mask": 0.0,
+        "llm": 0.0,
+        "total": 14.212
+      }
+    },
+    {
+      "document": "adv_042_edge_case_42.pdf",
+      "scanned": false,
+      "mode": "regex_only",
+      "llm_json_valid": null,
+      "status": "PARTIAL PASS",
+      "roundtrip": true,
+      "tp": 3,
+      "fp": 0,
+      "fn": 2,
+      "leaks": [
+        {
+          "text": "Antoine Mercier",
+          "type": "PERSON",
+          "sensitive": true
+        },
+        {
+          "text": "Orion Data Ltd.",
+          "type": "ORG",
+          "sensitive": true
+        }
+      ],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PERSON": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "ORG": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 9.59,
+        "regex": 0.065,
+        "tpl_match": 0.519,
+        "tpl_mask": 0.0,
+        "llm": 0.0,
+        "total": 10.174
+      }
+    },
+    {
+      "document": "adv_043_edge_case_43.pdf",
+      "scanned": false,
+      "mode": "regex_only",
+      "llm_json_valid": null,
+      "status": "PARTIAL PASS",
+      "roundtrip": true,
+      "tp": 3,
+      "fp": 0,
+      "fn": 2,
+      "leaks": [
+        {
+          "text": "CHLOÉ GARNIER",
+          "type": "PERSON",
+          "sensitive": true
+        },
+        {
+          "text": "Vega Conseil GmbH",
+          "type": "ORG",
+          "sensitive": true
+        }
+      ],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PERSON": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "ORG": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 8.144,
+        "regex": 0.067,
+        "tpl_match": 0.509,
+        "tpl_mask": 0.0,
+        "llm": 0.0,
+        "total": 8.72
+      }
+    },
+    {
+      "document": "adv_044_edge_case_44.pdf",
+      "scanned": false,
+      "mode": "regex_only",
+      "llm_json_valid": null,
+      "status": "PARTIAL PASS",
+      "roundtrip": true,
+      "tp": 3,
+      "fp": 0,
+      "fn": 2,
+      "leaks": [
+        {
+          "text": "Nicolas Faure",
+          "type": "PERSON",
+          "sensitive": true
+        },
+        {
+          "text": "Apex Tech B.V.",
+          "type": "ORG",
+          "sensitive": true
+        }
+      ],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PERSON": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "ORG": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 10.324,
+        "regex": 0.064,
+        "tpl_match": 0.624,
+        "tpl_mask": 0.0,
+        "llm": 0.0,
+        "total": 11.012
+      }
+    },
+    {
+      "document": "adv_045_edge_case_45.pdf",
+      "scanned": false,
+      "mode": "regex_only",
+      "llm_json_valid": null,
+      "status": "PARTIAL PASS",
+      "roundtrip": true,
+      "tp": 3,
+      "fp": 0,
+      "fn": 2,
+      "leaks": [
+        {
+          "text": "HENRI LEFÈVRE",
+          "type": "PERSON",
+          "sensitive": true
+        },
+        {
+          "text": "Delta Sys SAS",
+          "type": "ORG",
+          "sensitive": true
+        }
+      ],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PERSON": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "ORG": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 12.808,
+        "regex": 0.061,
+        "tpl_match": 0.552,
+        "tpl_mask": 0.0,
+        "llm": 0.0,
+        "total": 13.42
+      }
+    },
+    {
+      "document": "adv_046_edge_case_46.pdf",
+      "scanned": false,
+      "mode": "regex_only",
+      "llm_json_valid": null,
+      "status": "PARTIAL PASS",
+      "roundtrip": true,
+      "tp": 3,
+      "fp": 0,
+      "fn": 2,
+      "leaks": [
+        {
+          "text": "Camille Girard",
+          "type": "PERSON",
+          "sensitive": true
+        },
+        {
+          "text": "Nova Cloud SARL",
+          "type": "ORG",
+          "sensitive": true
+        }
+      ],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PERSON": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "ORG": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 9.366,
+        "regex": 0.065,
+        "tpl_match": 0.611,
+        "tpl_mask": 0.0,
+        "llm": 0.0,
+        "total": 10.042
+      }
+    },
+    {
+      "document": "adv_047_edge_case_47.pdf",
+      "scanned": false,
+      "mode": "regex_only",
+      "llm_json_valid": null,
+      "status": "PARTIAL PASS",
+      "roundtrip": true,
+      "tp": 3,
+      "fp": 0,
+      "fn": 2,
+      "leaks": [
+        {
+          "text": "ANTOINE MERCIER",
+          "type": "PERSON",
+          "sensitive": true
+        },
+        {
+          "text": "Orion Data Ltd.",
+          "type": "ORG",
+          "sensitive": true
+        }
+      ],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PERSON": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "ORG": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 9.123,
+        "regex": 0.056,
+        "tpl_match": 0.534,
+        "tpl_mask": 0.0,
+        "llm": 0.0,
+        "total": 9.713
+      }
+    },
+    {
+      "document": "adv_048_edge_case_48.pdf",
+      "scanned": false,
+      "mode": "regex_only",
+      "llm_json_valid": null,
+      "status": "PARTIAL PASS",
+      "roundtrip": true,
+      "tp": 3,
+      "fp": 0,
+      "fn": 2,
+      "leaks": [
+        {
+          "text": "Chloé Garnier",
+          "type": "PERSON",
+          "sensitive": true
+        },
+        {
+          "text": "Vega Conseil GmbH",
+          "type": "ORG",
+          "sensitive": true
+        }
+      ],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PERSON": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "ORG": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 11.525,
+        "regex": 0.112,
+        "tpl_match": 0.84,
+        "tpl_mask": 0.0,
+        "llm": 0.0,
+        "total": 12.477
+      }
+    },
+    {
+      "document": "adv_049_edge_case_49.pdf",
+      "scanned": false,
+      "mode": "regex_only",
+      "llm_json_valid": null,
+      "status": "PARTIAL PASS",
+      "roundtrip": true,
+      "tp": 3,
+      "fp": 0,
+      "fn": 2,
+      "leaks": [
+        {
+          "text": "NICOLAS FAURE",
+          "type": "PERSON",
+          "sensitive": true
+        },
+        {
+          "text": "Apex Tech B.V.",
+          "type": "ORG",
+          "sensitive": true
+        }
+      ],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PERSON": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "ORG": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 10.645,
+        "regex": 0.057,
+        "tpl_match": 0.547,
+        "tpl_mask": 0.0,
+        "llm": 0.0,
+        "total": 11.249
+      }
+    },
+    {
+      "document": "adv_050_scanned_image_only.pdf",
+      "scanned": true,
+      "mode": "empty_text_no_ocr",
+      "status": "FAIL",
+      "roundtrip": false,
+      "tp": 0,
+      "fp": 0,
+      "fn": 4,
+      "leaks": [
+        {
+          "text": "#FA900050",
+          "type": "INVOICE_ID",
+          "sensitive": true
+        },
+        {
+          "text": "Jean-Luc Picard",
+          "type": "PERSON",
+          "sensitive": true
+        },
+        {
+          "text": "10 Rue Spatiale",
+          "type": "ADDRESS",
+          "sensitive": true
+        },
+        {
+          "text": "75001 Paris",
+          "type": "ADDRESS",
+          "sensitive": true
+        }
+      ],
+      "lost_preserved": [],
+      "per_category": {
+        "INVOICE_ID": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "PERSON": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "ADDRESS": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        }
+      },
+      "timings_ms": {
+        "load": 21.814,
+        "regex": 0.0,
+        "tpl": 0.0,
+        "llm": 0.0,
+        "total": 21.814
+      }
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "adv_010",
+  "slug": "common_first_last",
+  "document": "adv_010_common_first_last.pdf",
+  "scanned": false,
+  "note": "",
+  "expected_entities": [
+    {
+      "text": "#FA900010",
+      "type": "INVOICE_ID",
+      "sensitive": true
+    },
+    {
+      "text": "France Service",
+      "type": "PERSON",
+      "sensitive": true
+    },
+    {
+      "text": "1 Place Centrale",
+      "type": "ADDRESS",
+      "sensitive": true
+    },
+    {
+      "text": "44000 Nantes",
+      "type": "ADDRESS",
+      "sensitive": true
+    }
+  ],
+  "preserved_terms": [
+    "75.00 EUR"
+  ]
+}

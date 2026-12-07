@@ -1,0 +1,28 @@
+{
+  "id": "adv_026",
+  "slug": "unexpected_linebreaks",
+  "document": "adv_026_unexpected_linebreaks.pdf",
+  "scanned": false,
+  "note": "",
+  "expected_entities": [
+    {
+      "text": "#FA900026",
+      "type": "INVOICE_ID",
+      "sensitive": true
+    },
+    {
+      "text": "Nadia",
+      "type": "PERSON",
+      "sensitive": true
+    },
+    {
+      "text": "Lefebvre",
+      "type": "PERSON",
+      "sensitive": true
+    }
+  ],
+  "preserved_terms": [
+    "20 %",
+    "140.00 EUR"
+  ]
+}

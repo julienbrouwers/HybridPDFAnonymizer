@@ -1,0 +1,27 @@
+{
+  "id": "adv_020",
+  "slug": "vat_and_siret_compact",
+  "document": "adv_020_vat_and_siret_compact.pdf",
+  "scanned": false,
+  "note": "",
+  "expected_entities": [
+    {
+      "text": "#FA900020",
+      "type": "INVOICE_ID",
+      "sensitive": true
+    },
+    {
+      "text": "81234567800019",
+      "type": "SIRET",
+      "sensitive": true
+    },
+    {
+      "text": "BE0123456789",
+      "type": "VAT_ID",
+      "sensitive": true
+    }
+  ],
+  "preserved_terms": [
+    "180.00 EUR"
+  ]
+}

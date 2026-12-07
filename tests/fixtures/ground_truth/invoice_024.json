@@ -1,0 +1,76 @@
+{
+  "document": "invoice_024.pdf",
+  "category": "marketplace_multipage",
+  "pages": 2,
+  "expected_entities": [
+    {
+      "text": "Sophie Bernard",
+      "type": "PERSON",
+      "sensitive": true
+    },
+    {
+      "text": "EuroTech Logistics GmbH",
+      "type": "ORG",
+      "sensitive": true
+    },
+    {
+      "text": "15 Place de la Gare",
+      "type": "ADDRESS",
+      "sensitive": true
+    },
+    {
+      "text": "31000 Toulouse",
+      "type": "ADDRESS",
+      "sensitive": true
+    },
+    {
+      "text": "sophie.bernard24@example-corp.test",
+      "type": "EMAIL",
+      "sensitive": true
+    },
+    {
+      "text": "06 34 44 54 64",
+      "type": "PHONE",
+      "sensitive": true
+    },
+    {
+      "text": "FAC-2026-024",
+      "type": "INVOICE_ID",
+      "sensitive": true
+    },
+    {
+      "text": "CMD200024",
+      "type": "ORDER_ID",
+      "sensitive": true
+    },
+    {
+      "text": "LU20000312",
+      "type": "VAT_ID",
+      "sensitive": true
+    },
+    {
+      "text": "812 345 124 00034",
+      "type": "SIRET",
+      "sensitive": true
+    },
+    {
+      "text": "PAYREF024XYZ987654",
+      "type": "PAYMENT_REF",
+      "sensitive": true
+    }
+  ],
+  "preserved_terms": [
+    "REF-412",
+    "Maintenance Serveur Annuelle",
+    "300.00 EUR",
+    "5.5 %",
+    "316.50 EUR",
+    "1",
+    "25/07/2026"
+  ],
+  "validation": {
+    "missing_entities_in_extracted_text": [],
+    "missing_preserved_in_extracted_text": [],
+    "valid": true
+  }
+}

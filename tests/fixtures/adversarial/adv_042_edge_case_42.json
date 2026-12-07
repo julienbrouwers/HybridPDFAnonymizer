@@ -1,0 +1,40 @@
+{
+  "id": "adv_042",
+  "slug": "edge_case_42",
+  "document": "adv_042_edge_case_42.pdf",
+  "scanned": false,
+  "note": "",
+  "expected_entities": [
+    {
+      "text": "FAC-2026-942",
+      "type": "INVOICE_ID",
+      "sensitive": true
+    },
+    {
+      "text": "Antoine Mercier",
+      "type": "PERSON",
+      "sensitive": true
+    },
+    {
+      "text": "Orion Data Ltd.",
+      "type": "ORG",
+      "sensitive": true
+    },
+    {
+      "text": "billing42@vendor-42.test",
+      "type": "EMAIL",
+      "sensitive": true
+    },
+    {
+      "text": "06 42 52 62 72",
+      "type": "PHONE",
+      "sensitive": true
+    }
+  ],
+  "preserved_terms": [
+    "29/02/2024",
+    "Spectromètre X-42",
+    "14,327.89 EUR",
+    "20 %"
+  ]
+}

@@ -1,0 +1,11 @@
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.venv/
+venv/
+.env
+*.log
+a_valider/*.json
+gabarits/*.json
+!a_valider/.gitkeep
+!gabarits/.gitkeep

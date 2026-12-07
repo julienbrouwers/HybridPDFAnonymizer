@@ -1,0 +1,24 @@
+{
+  "id": "adv_027",
+  "slug": "preexisting_placeholders",
+  "document": "adv_027_preexisting_placeholders.pdf",
+  "scanned": false,
+  "note": "",
+  "expected_entities": [
+    {
+      "text": "FAC-2026-927",
+      "type": "INVOICE_ID",
+      "sensitive": true
+    },
+    {
+      "text": "Thomas Laurent",
+      "type": "PERSON",
+      "sensitive": true
+    }
+  ],
+  "preserved_terms": [
+    "[REF_INTERNE]",
+    "[PERSON_1]",
+    "220.00 EUR"
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "document": "invoice_012.pdf",
+  "category": "multi_address",
+  "pages": 1,
+  "expected_entities": [
+    {
+      "text": "Claire Laurent",
+      "type": "PERSON",
+      "sensitive": true
+    },
+    {
+      "text": "Hexa Solutions SARL",
+      "type": "ORG",
+      "sensitive": true
+    },
+    {
+      "text": "24 Avenue Victor Hugo",
+      "type": "ADDRESS",
+      "sensitive": true
+    },
+    {
+      "text": "69003 Lyon",
+      "type": "ADDRESS",
+      "sensitive": true
+    },
+    {
+      "text": "claire.laurent12@example-corp.test",
+      "type": "EMAIL",
+      "sensitive": true
+    },
+    {
+      "text": "06 22 32 42 52",
+      "type": "PHONE",
+      "sensitive": true
+    },
+    {
+      "text": "FAC-2026-012",
+      "type": "INVOICE_ID",
+      "sensitive": true
+    },
+    {
+      "text": "CMD200012",
+      "type": "ORDER_ID",
+      "sensitive": true
+    },
+    {
+      "text": "LU20000156",
+      "type": "VAT_ID",
+      "sensitive": true
+    },
+    {
+      "text": "812 345 112 00022",
+      "type": "SIRET",
+      "sensitive": true
+    },
+    {
+      "text": "PAYREF012XYZ987654",
+      "type": "PAYMENT_REF",
+      "sensitive": true
+    },
+    {
+      "text": "Paul Robert",
+      "type": "PERSON",
+      "sensitive": true
+    },
+    {
+      "text": "3 Impasse Pasteur",
+      "type": "ADDRESS",
+      "sensitive": true
+    },
+    {
+      "text": "67000 Strasbourg",
+      "type": "ADDRESS",
+      "sensitive": true
+    }
+  ],
+  "preserved_terms": [
+    "REF-204",
+    "Module Sauvegarde Chiffree",
+    "85.50 EUR",
+    "20 %",
+    "102.60 EUR",
+    "2",
+    "13/04/2026"
+  ],
+  "validation": {
+    "missing_entities_in_extracted_text": [],
+    "missing_preserved_in_extracted_text": [],
+    "valid": true
+  }
+}

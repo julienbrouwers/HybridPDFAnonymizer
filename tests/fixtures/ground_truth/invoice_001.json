@@ -1,0 +1,76 @@
+{
+  "document": "invoice_001.pdf",
+  "category": "simple",
+  "pages": 1,
+  "expected_entities": [
+    {
+      "text": "Jean Petit",
+      "type": "PERSON",
+      "sensitive": true
+    },
+    {
+      "text": "Atelier Nord SAS",
+      "type": "ORG",
+      "sensitive": true
+    },
+    {
+      "text": "10 Rue des Lilas",
+      "type": "ADDRESS",
+      "sensitive": true
+    },
+    {
+      "text": "59000 Lille",
+      "type": "ADDRESS",
+      "sensitive": true
+    },
+    {
+      "text": "jean.petit1@example-corp.test",
+      "type": "EMAIL",
+      "sensitive": true
+    },
+    {
+      "text": "06 11 21 31 41",
+      "type": "PHONE",
+      "sensitive": true
+    },
+    {
+      "text": "#FA100001",
+      "type": "INVOICE_ID",
+      "sensitive": true
+    },
+    {
+      "text": "403-1000001-2000001",
+      "type": "ORDER_ID",
+      "sensitive": true
+    },
+    {
+      "text": "FR10000017",
+      "type": "VAT_ID",
+      "sensitive": true
+    },
+    {
+      "text": "812 345 101 00011",
+      "type": "SIRET",
+      "sensitive": true
+    },
+    {
+      "text": "PAYREF001XYZ987654",
+      "type": "PAYMENT_REF",
+      "sensitive": true
+    }
+  ],
+  "preserved_terms": [
+    "REF-101",
+    "Licence Logiciel Gestion",
+    "120.00 EUR",
+    "20 %",
+    "144.00 EUR",
+    "1",
+    "02/02/2026"
+  ],
+  "validation": {
+    "missing_entities_in_extracted_text": [],
+    "missing_preserved_in_extracted_text": [],
+    "valid": true
+  }
+}

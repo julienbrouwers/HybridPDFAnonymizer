@@ -1,0 +1,32 @@
+{
+  "id": "adv_011",
+  "slug": "multiline_address",
+  "document": "adv_011_multiline_address.pdf",
+  "scanned": false,
+  "note": "",
+  "expected_entities": [
+    {
+      "text": "FAC-2026-911",
+      "type": "INVOICE_ID",
+      "sensitive": true
+    },
+    {
+      "text": "Thomas Michel",
+      "type": "PERSON",
+      "sensitive": true
+    },
+    {
+      "text": "18 Rue Carnot",
+      "type": "ADDRESS",
+      "sensitive": true
+    },
+    {
+      "text": "59000 Lille",
+      "type": "ADDRESS",
+      "sensitive": true
+    }
+  ],
+  "preserved_terms": [
+    "110.00 EUR"
+  ]
+}

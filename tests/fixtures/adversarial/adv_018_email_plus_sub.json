@@ -1,0 +1,22 @@
+{
+  "id": "adv_018",
+  "slug": "email_plus_sub",
+  "document": "adv_018_email_plus_sub.pdf",
+  "scanned": false,
+  "note": "",
+  "expected_entities": [
+    {
+      "text": "#FA900018",
+      "type": "INVOICE_ID",
+      "sensitive": true
+    },
+    {
+      "text": "jean.dupont+facture2026@billing.sub-domain.co.uk",
+      "type": "EMAIL",
+      "sensitive": true
+    }
+  ],
+  "preserved_terms": [
+    "60.00 EUR"
+  ]
+}

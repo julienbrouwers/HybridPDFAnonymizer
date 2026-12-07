@@ -1,0 +1,86 @@
+{
+  "document": "invoice_018.pdf",
+  "category": "mixed_case",
+  "pages": 1,
+  "expected_entities": [
+    {
+      "text": "Emma Robert",
+      "type": "PERSON",
+      "sensitive": true
+    },
+    {
+      "text": "Veloce Distribution SARL",
+      "type": "ORG",
+      "sensitive": true
+    },
+    {
+      "text": "55 Rue Nationale",
+      "type": "ADDRESS",
+      "sensitive": true
+    },
+    {
+      "text": "67000 Strasbourg",
+      "type": "ADDRESS",
+      "sensitive": true
+    },
+    {
+      "text": "emma.robert18@example-corp.test",
+      "type": "EMAIL",
+      "sensitive": true
+    },
+    {
+      "text": "06 28 38 48 58",
+      "type": "PHONE",
+      "sensitive": true
+    },
+    {
+      "text": "FAC-2026-018",
+      "type": "INVOICE_ID",
+      "sensitive": true
+    },
+    {
+      "text": "CMD200018",
+      "type": "ORDER_ID",
+      "sensitive": true
+    },
+    {
+      "text": "LU20000234",
+      "type": "VAT_ID",
+      "sensitive": true
+    },
+    {
+      "text": "812 345 118 00028",
+      "type": "SIRET",
+      "sensitive": true
+    },
+    {
+      "text": "PAYREF018XYZ987654",
+      "type": "PAYMENT_REF",
+      "sensitive": true
+    },
+    {
+      "text": "EMMA ROBERT",
+      "type": "PERSON",
+      "sensitive": true
+    },
+    {
+      "text": "55 rue nationale",
+      "type": "ADDRESS",
+      "sensitive": true
+    }
+  ],
+  "preserved_terms": [
+    "REF-309",
+    "Audit Securite Reseau",
+    "450.00 EUR",
+    "20 %",
+    "540.00 EUR",
+    "1",
+    "19/01/2026"
+  ],
+  "validation": {
+    "missing_entities_in_extracted_text": [],
+    "missing_preserved_in_extracted_text": [],
+    "valid": true
+  }
+}

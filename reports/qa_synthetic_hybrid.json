@@ -1,0 +1,2276 @@
+{
+  "suite": "synthetic",
+  "use_llm": true,
+  "count": 30,
+  "pass": 28,
+  "partial_pass": 2,
+  "fail": 0,
+  "roundtrip_ok": 30,
+  "tp": 355,
+  "fp_preserved": 0,
+  "fn_leaks": 3,
+  "recall": 0.9916,
+  "precision_vs_preserved": 1.0,
+  "f1": 0.9958,
+  "per_category": {
+    "PERSON": {
+      "tp": 40,
+      "fn": 0,
+      "recall": 1.0
+    },
+    "ORG": {
+      "tp": 32,
+      "fn": 1,
+      "recall": 0.9697
+    },
+    "ADDRESS": {
+      "tp": 73,
+      "fn": 2,
+      "recall": 0.9733
+    },
+    "EMAIL": {
+      "tp": 30,
+      "fn": 0,
+      "recall": 1.0
+    },
+    "PHONE": {
+      "tp": 30,
+      "fn": 0,
+      "recall": 1.0
+    },
+    "INVOICE_ID": {
+      "tp": 30,
+      "fn": 0,
+      "recall": 1.0
+    },
+    "ORDER_ID": {
+      "tp": 30,
+      "fn": 0,
+      "recall": 1.0
+    },
+    "VAT_ID": {
+      "tp": 30,
+      "fn": 0,
+      "recall": 1.0
+    },
+    "SIRET": {
+      "tp": 30,
+      "fn": 0,
+      "recall": 1.0
+    },
+    "PAYMENT_REF": {
+      "tp": 30,
+      "fn": 0,
+      "recall": 1.0
+    }
+  },
+  "results": [
+    {
+      "document": "invoice_001.pdf",
+      "scanned": false,
+      "mode": "gabarit:synthetic_standard",
+      "llm_json_valid": null,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 11,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "PERSON": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORG": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ADDRESS": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORDER_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "VAT_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "SIRET": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PAYMENT_REF": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 8.038,
+        "regex": 0.764,
+        "tpl_match": 0.566,
+        "tpl_mask": 0.403,
+        "llm": 0.0,
+        "total": 9.771
+      }
+    },
+    {
+      "document": "invoice_002.pdf",
+      "scanned": false,
+      "mode": "gabarit:synthetic_standard",
+      "llm_json_valid": null,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 11,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "PERSON": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORG": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ADDRESS": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORDER_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "VAT_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "SIRET": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PAYMENT_REF": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 2.199,
+        "regex": 0.124,
+        "tpl_match": 0.625,
+        "tpl_mask": 0.384,
+        "llm": 0.0,
+        "total": 3.333
+      }
+    },
+    {
+      "document": "invoice_003.pdf",
+      "scanned": false,
+      "mode": "gabarit:synthetic_standard",
+      "llm_json_valid": null,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 11,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "PERSON": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORG": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ADDRESS": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORDER_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "VAT_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "SIRET": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PAYMENT_REF": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 1.966,
+        "regex": 0.117,
+        "tpl_match": 0.545,
+        "tpl_mask": 0.373,
+        "llm": 0.0,
+        "total": 3.001
+      }
+    },
+    {
+      "document": "invoice_004.pdf",
+      "scanned": false,
+      "mode": "gabarit:synthetic_standard",
+      "llm_json_valid": null,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 11,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "PERSON": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORG": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ADDRESS": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORDER_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "VAT_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "SIRET": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PAYMENT_REF": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 1.802,
+        "regex": 0.113,
+        "tpl_match": 0.457,
+        "tpl_mask": 0.362,
+        "llm": 0.0,
+        "total": 2.734
+      }
+    },
+    {
+      "document": "invoice_005.pdf",
+      "scanned": false,
+      "mode": "gabarit:synthetic_standard",
+      "llm_json_valid": null,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 11,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "PERSON": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORG": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ADDRESS": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORDER_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "VAT_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "SIRET": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PAYMENT_REF": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 1.758,
+        "regex": 0.113,
+        "tpl_match": 0.436,
+        "tpl_mask": 0.368,
+        "llm": 0.0,
+        "total": 2.675
+      }
+    },
+    {
+      "document": "invoice_006.pdf",
+      "scanned": false,
+      "mode": "gabarit:synthetic_standard",
+      "llm_json_valid": null,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 11,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "PERSON": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORG": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ADDRESS": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORDER_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "VAT_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "SIRET": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PAYMENT_REF": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 1.739,
+        "regex": 0.115,
+        "tpl_match": 0.469,
+        "tpl_mask": 0.368,
+        "llm": 0.0,
+        "total": 2.692
+      }
+    },
+    {
+      "document": "invoice_007.pdf",
+      "scanned": false,
+      "mode": "gabarit:synthetic_standard",
+      "llm_json_valid": null,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 11,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "PERSON": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORG": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ADDRESS": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORDER_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "VAT_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "SIRET": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PAYMENT_REF": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 1.843,
+        "regex": 0.118,
+        "tpl_match": 0.605,
+        "tpl_mask": 0.401,
+        "llm": 0.0,
+        "total": 2.966
+      }
+    },
+    {
+      "document": "invoice_008.pdf",
+      "scanned": false,
+      "mode": "gabarit:synthetic_standard",
+      "llm_json_valid": null,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 11,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "PERSON": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORG": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ADDRESS": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORDER_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "VAT_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "SIRET": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PAYMENT_REF": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 2.259,
+        "regex": 0.119,
+        "tpl_match": 0.575,
+        "tpl_mask": 0.416,
+        "llm": 0.0,
+        "total": 3.369
+      }
+    },
+    {
+      "document": "invoice_009.pdf",
+      "scanned": false,
+      "mode": "gabarit:synthetic_standard",
+      "llm_json_valid": null,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 11,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "PERSON": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORG": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ADDRESS": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORDER_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "VAT_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "SIRET": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PAYMENT_REF": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 1.903,
+        "regex": 0.123,
+        "tpl_match": 0.562,
+        "tpl_mask": 0.375,
+        "llm": 0.0,
+        "total": 2.963
+      }
+    },
+    {
+      "document": "invoice_010.pdf",
+      "scanned": false,
+      "mode": "gabarit:synthetic_standard",
+      "llm_json_valid": null,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 11,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "PERSON": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORG": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ADDRESS": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORDER_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "VAT_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "SIRET": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PAYMENT_REF": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 1.955,
+        "regex": 0.118,
+        "tpl_match": 0.605,
+        "tpl_mask": 0.393,
+        "llm": 0.0,
+        "total": 3.071
+      }
+    },
+    {
+      "document": "invoice_011.pdf",
+      "scanned": false,
+      "mode": "gabarit:synthetic_multi_address",
+      "llm_json_valid": null,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 14,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "PERSON": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORG": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ADDRESS": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORDER_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "VAT_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "SIRET": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PAYMENT_REF": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 1.968,
+        "regex": 0.178,
+        "tpl_match": 0.456,
+        "tpl_mask": 0.361,
+        "llm": 0.0,
+        "total": 2.963
+      }
+    },
+    {
+      "document": "invoice_012.pdf",
+      "scanned": false,
+      "mode": "gabarit:synthetic_multi_address",
+      "llm_json_valid": null,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 14,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "PERSON": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORG": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ADDRESS": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORDER_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "VAT_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "SIRET": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PAYMENT_REF": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 1.995,
+        "regex": 0.128,
+        "tpl_match": 0.397,
+        "tpl_mask": 0.246,
+        "llm": 0.0,
+        "total": 2.767
+      }
+    },
+    {
+      "document": "invoice_013.pdf",
+      "scanned": false,
+      "mode": "gabarit:synthetic_multi_address",
+      "llm_json_valid": null,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 14,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "PERSON": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORG": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ADDRESS": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORDER_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "VAT_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "SIRET": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PAYMENT_REF": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 2.279,
+        "regex": 0.138,
+        "tpl_match": 0.485,
+        "tpl_mask": 0.269,
+        "llm": 0.0,
+        "total": 3.171
+      }
+    },
+    {
+      "document": "invoice_014.pdf",
+      "scanned": false,
+      "mode": "gabarit:synthetic_multi_address",
+      "llm_json_valid": null,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 14,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "PERSON": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORG": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ADDRESS": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORDER_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "VAT_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "SIRET": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PAYMENT_REF": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 1.994,
+        "regex": 0.136,
+        "tpl_match": 0.394,
+        "tpl_mask": 0.261,
+        "llm": 0.0,
+        "total": 2.785
+      }
+    },
+    {
+      "document": "invoice_015.pdf",
+      "scanned": false,
+      "mode": "gabarit:synthetic_multi_address",
+      "llm_json_valid": null,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 14,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "PERSON": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORG": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ADDRESS": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORDER_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "VAT_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "SIRET": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PAYMENT_REF": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 1.901,
+        "regex": 0.13,
+        "tpl_match": 0.316,
+        "tpl_mask": 0.24,
+        "llm": 0.0,
+        "total": 2.587
+      }
+    },
+    {
+      "document": "invoice_016.pdf",
+      "scanned": false,
+      "mode": "llm:qwen3.5:4b",
+      "llm_json_valid": true,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 13,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "PERSON": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORG": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ADDRESS": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORDER_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "VAT_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "SIRET": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PAYMENT_REF": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 1.718,
+        "regex": 0.116,
+        "tpl_match": 0.496,
+        "tpl_mask": 0.0,
+        "llm": 40128.525,
+        "total": 40130.855
+      }
+    },
+    {
+      "document": "invoice_017.pdf",
+      "scanned": false,
+      "mode": "llm:qwen3.5:4b",
+      "llm_json_valid": true,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 13,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "PERSON": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORG": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ADDRESS": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORDER_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "VAT_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "SIRET": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PAYMENT_REF": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 3.526,
+        "regex": 0.178,
+        "tpl_match": 0.985,
+        "tpl_mask": 0.0,
+        "llm": 15808.794,
+        "total": 15813.484
+      }
+    },
+    {
+      "document": "invoice_018.pdf",
+      "scanned": false,
+      "mode": "llm:qwen3.5:4b",
+      "llm_json_valid": true,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 13,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "PERSON": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORG": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ADDRESS": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORDER_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "VAT_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "SIRET": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PAYMENT_REF": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 38.174,
+        "regex": 0.288,
+        "tpl_match": 1.141,
+        "tpl_mask": 0.0,
+        "llm": 14242.205,
+        "total": 14281.809
+      }
+    },
+    {
+      "document": "invoice_019.pdf",
+      "scanned": false,
+      "mode": "llm:qwen3.5:4b",
+      "llm_json_valid": true,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 13,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "PERSON": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORG": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ADDRESS": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORDER_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "VAT_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "SIRET": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PAYMENT_REF": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 4.052,
+        "regex": 0.239,
+        "tpl_match": 0.956,
+        "tpl_mask": 0.0,
+        "llm": 13746.291,
+        "total": 13751.538
+      }
+    },
+    {
+      "document": "invoice_020.pdf",
+      "scanned": false,
+      "mode": "llm:qwen3.5:4b",
+      "llm_json_valid": true,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 13,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "PERSON": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORG": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ADDRESS": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORDER_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "VAT_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "SIRET": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PAYMENT_REF": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 4.295,
+        "regex": 0.242,
+        "tpl_match": 1.029,
+        "tpl_mask": 0.0,
+        "llm": 14594.769,
+        "total": 14600.334
+      }
+    },
+    {
+      "document": "invoice_021.pdf",
+      "scanned": false,
+      "mode": "llm:qwen3.5:4b",
+      "llm_json_valid": true,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 12,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "PERSON": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORG": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        "ADDRESS": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORDER_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "VAT_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "SIRET": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PAYMENT_REF": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 6.091,
+        "regex": 0.366,
+        "tpl_match": 1.267,
+        "tpl_mask": 0.0,
+        "llm": 9522.961,
+        "total": 9530.685
+      }
+    },
+    {
+      "document": "invoice_022.pdf",
+      "scanned": false,
+      "mode": "llm:qwen3.5:4b",
+      "llm_json_valid": true,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 12,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "PERSON": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORG": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        "ADDRESS": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORDER_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "VAT_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "SIRET": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PAYMENT_REF": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 3.599,
+        "regex": 0.185,
+        "tpl_match": 0.831,
+        "tpl_mask": 0.0,
+        "llm": 9654.458,
+        "total": 9659.074
+      }
+    },
+    {
+      "document": "invoice_023.pdf",
+      "scanned": false,
+      "mode": "llm:qwen3.5:4b",
+      "llm_json_valid": true,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 12,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "PERSON": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORG": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        "ADDRESS": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORDER_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "VAT_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "SIRET": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PAYMENT_REF": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 4.192,
+        "regex": 0.336,
+        "tpl_match": 1.267,
+        "tpl_mask": 0.0,
+        "llm": 11107.538,
+        "total": 11113.333
+      }
+    },
+    {
+      "document": "invoice_024.pdf",
+      "scanned": false,
+      "mode": "llm:qwen3.5:4b",
+      "llm_json_valid": true,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 11,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "PERSON": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORG": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ADDRESS": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORDER_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "VAT_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "SIRET": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PAYMENT_REF": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 10.712,
+        "regex": 0.459,
+        "tpl_match": 1.491,
+        "tpl_mask": 0.0,
+        "llm": 8944.254,
+        "total": 8956.916
+      }
+    },
+    {
+      "document": "invoice_025.pdf",
+      "scanned": false,
+      "mode": "llm:qwen3.5:4b",
+      "llm_json_valid": true,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 11,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "PERSON": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORG": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ADDRESS": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORDER_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "VAT_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "SIRET": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PAYMENT_REF": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 9.234,
+        "regex": 0.254,
+        "tpl_match": 0.987,
+        "tpl_mask": 0.0,
+        "llm": 9158.83,
+        "total": 9169.304
+      }
+    },
+    {
+      "document": "invoice_026.pdf",
+      "scanned": false,
+      "mode": "llm:qwen3.5:4b",
+      "llm_json_valid": true,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 11,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "PERSON": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORG": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ADDRESS": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORDER_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "VAT_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "SIRET": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PAYMENT_REF": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 6.03,
+        "regex": 0.408,
+        "tpl_match": 1.285,
+        "tpl_mask": 0.0,
+        "llm": 10003.71,
+        "total": 10011.433
+      }
+    },
+    {
+      "document": "invoice_027.pdf",
+      "scanned": false,
+      "mode": "llm:qwen3.5:4b",
+      "llm_json_valid": true,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 11,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "PERSON": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORG": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ADDRESS": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORDER_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "VAT_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "SIRET": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PAYMENT_REF": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 5.185,
+        "regex": 0.274,
+        "tpl_match": 1.193,
+        "tpl_mask": 0.0,
+        "llm": 8147.445,
+        "total": 8154.097
+      }
+    },
+    {
+      "document": "invoice_028.pdf",
+      "scanned": false,
+      "mode": "llm:qwen3.5:4b",
+      "llm_json_valid": true,
+      "status": "PARTIAL PASS",
+      "roundtrip": true,
+      "tp": 10,
+      "fp": 0,
+      "fn": 1,
+      "leaks": [
+        {
+          "text": "Veloce Distribution SARL",
+          "type": "ORG",
+          "sensitive": true
+        }
+      ],
+      "lost_preserved": [],
+      "per_category": {
+        "PERSON": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORG": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "ADDRESS": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORDER_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "VAT_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "SIRET": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PAYMENT_REF": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 3.987,
+        "regex": 0.188,
+        "tpl_match": 0.958,
+        "tpl_mask": 0.0,
+        "llm": 7075.631,
+        "total": 7080.765
+      }
+    },
+    {
+      "document": "invoice_029.pdf",
+      "scanned": false,
+      "mode": "llm:qwen3.5:4b",
+      "llm_json_valid": true,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 11,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "PERSON": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORG": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ADDRESS": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORDER_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "VAT_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "SIRET": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PAYMENT_REF": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 5.49,
+        "regex": 0.246,
+        "tpl_match": 1.012,
+        "tpl_mask": 0.0,
+        "llm": 8988.421,
+        "total": 8995.168
+      }
+    },
+    {
+      "document": "invoice_030.pdf",
+      "scanned": false,
+      "mode": "llm:qwen3.5:4b",
+      "llm_json_valid": true,
+      "status": "PARTIAL PASS",
+      "roundtrip": true,
+      "tp": 9,
+      "fp": 0,
+      "fn": 2,
+      "leaks": [
+        {
+          "text": "31 Cours Lafayette",
+          "type": "ADDRESS",
+          "sensitive": true
+        },
+        {
+          "text": "13001 Marseille",
+          "type": "ADDRESS",
+          "sensitive": true
+        }
+      ],
+      "lost_preserved": [],
+      "per_category": {
+        "PERSON": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORG": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ADDRESS": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORDER_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "VAT_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "SIRET": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PAYMENT_REF": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 5.738,
+        "regex": 0.328,
+        "tpl_match": 1.36,
+        "tpl_mask": 0.0,
+        "llm": 5353.995,
+        "total": 5361.42
+      }
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "adv_014",
+  "slug": "intl_address_de",
+  "document": "adv_014_intl_address_de.pdf",
+  "scanned": false,
+  "note": "",
+  "expected_entities": [
+    {
+      "text": "#FA900014",
+      "type": "INVOICE_ID",
+      "sensitive": true
+    },
+    {
+      "text": "Muller GmbH",
+      "type": "ORG",
+      "sensitive": true
+    },
+    {
+      "text": "Friedrichstrasse 101",
+      "type": "ADDRESS",
+      "sensitive": true
+    },
+    {
+      "text": "DE123456789",
+      "type": "VAT_ID",
+      "sensitive": true
+    }
+  ],
+  "preserved_terms": [
+    "420.00 EUR"
+  ]
+}

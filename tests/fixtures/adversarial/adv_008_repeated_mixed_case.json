@@ -1,0 +1,37 @@
+{
+  "id": "adv_008",
+  "slug": "repeated_mixed_case",
+  "document": "adv_008_repeated_mixed_case.pdf",
+  "scanned": false,
+  "note": "",
+  "expected_entities": [
+    {
+      "text": "#FA900008",
+      "type": "INVOICE_ID",
+      "sensitive": true
+    },
+    {
+      "text": "NADIA MOREAU",
+      "type": "PERSON",
+      "sensitive": true
+    },
+    {
+      "text": "Nadia Moreau",
+      "type": "PERSON",
+      "sensitive": true
+    },
+    {
+      "text": "5 rue victor hugo",
+      "type": "ADDRESS",
+      "sensitive": true
+    },
+    {
+      "text": "5 RUE VICTOR HUGO",
+      "type": "ADDRESS",
+      "sensitive": true
+    }
+  ],
+  "preserved_terms": [
+    "80.00 EUR"
+  ]
+}

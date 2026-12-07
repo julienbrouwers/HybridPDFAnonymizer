@@ -1,0 +1,39 @@
+{
+  "id": "adv_041",
+  "slug": "edge_case_41",
+  "document": "adv_041_edge_case_41.pdf",
+  "scanned": false,
+  "note": "",
+  "expected_entities": [
+    {
+      "text": "FAC-2026-941",
+      "type": "INVOICE_ID",
+      "sensitive": true
+    },
+    {
+      "text": "CAMILLE GIRARD",
+      "type": "PERSON",
+      "sensitive": true
+    },
+    {
+      "text": "Nova Cloud SARL",
+      "type": "ORG",
+      "sensitive": true
+    },
+    {
+      "text": "billing41@vendor-41.test",
+      "type": "EMAIL",
+      "sensitive": true
+    },
+    {
+      "text": "06 41 51 61 71",
+      "type": "PHONE",
+      "sensitive": true
+    }
+  ],
+  "preserved_terms": [
+    "Support Niveau 2",
+    "450.00 EUR",
+    "20 %"
+  ]
+}

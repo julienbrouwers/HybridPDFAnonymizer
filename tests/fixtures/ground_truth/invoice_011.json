@@ -1,0 +1,91 @@
+{
+  "document": "invoice_011.pdf",
+  "category": "multi_address",
+  "pages": 1,
+  "expected_entities": [
+    {
+      "text": "Jean Petit",
+      "type": "PERSON",
+      "sensitive": true
+    },
+    {
+      "text": "Atelier Nord SAS",
+      "type": "ORG",
+      "sensitive": true
+    },
+    {
+      "text": "10 Rue des Lilas",
+      "type": "ADDRESS",
+      "sensitive": true
+    },
+    {
+      "text": "59000 Lille",
+      "type": "ADDRESS",
+      "sensitive": true
+    },
+    {
+      "text": "jean.petit11@example-corp.test",
+      "type": "EMAIL",
+      "sensitive": true
+    },
+    {
+      "text": "06 21 31 41 51",
+      "type": "PHONE",
+      "sensitive": true
+    },
+    {
+      "text": "#FA100011",
+      "type": "INVOICE_ID",
+      "sensitive": true
+    },
+    {
+      "text": "403-1000011-2000011",
+      "type": "ORDER_ID",
+      "sensitive": true
+    },
+    {
+      "text": "FR10000187",
+      "type": "VAT_ID",
+      "sensitive": true
+    },
+    {
+      "text": "812 345 111 00021",
+      "type": "SIRET",
+      "sensitive": true
+    },
+    {
+      "text": "PAYREF011XYZ987654",
+      "type": "PAYMENT_REF",
+      "sensitive": true
+    },
+    {
+      "text": "Nadia Petit",
+      "type": "PERSON",
+      "sensitive": true
+    },
+    {
+      "text": "42 Rue de la République",
+      "type": "ADDRESS",
+      "sensitive": true
+    },
+    {
+      "text": "33000 Bordeaux",
+      "type": "ADDRESS",
+      "sensitive": true
+    }
+  ],
+  "preserved_terms": [
+    "REF-101",
+    "Licence Logiciel Gestion",
+    "120.00 EUR",
+    "20 %",
+    "144.00 EUR",
+    "1",
+    "12/03/2026"
+  ],
+  "validation": {
+    "missing_entities_in_extracted_text": [],
+    "missing_preserved_in_extracted_text": [],
+    "valid": true
+  }
+}

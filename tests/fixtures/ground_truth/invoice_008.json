@@ -1,0 +1,76 @@
+{
+  "document": "invoice_008.pdf",
+  "category": "simple",
+  "pages": 1,
+  "expected_entities": [
+    {
+      "text": "Emma Robert",
+      "type": "PERSON",
+      "sensitive": true
+    },
+    {
+      "text": "Veloce Distribution SARL",
+      "type": "ORG",
+      "sensitive": true
+    },
+    {
+      "text": "55 Rue Nationale",
+      "type": "ADDRESS",
+      "sensitive": true
+    },
+    {
+      "text": "67000 Strasbourg",
+      "type": "ADDRESS",
+      "sensitive": true
+    },
+    {
+      "text": "emma.robert8@example-corp.test",
+      "type": "EMAIL",
+      "sensitive": true
+    },
+    {
+      "text": "06 18 28 38 48",
+      "type": "PHONE",
+      "sensitive": true
+    },
+    {
+      "text": "FAC-2026-008",
+      "type": "INVOICE_ID",
+      "sensitive": true
+    },
+    {
+      "text": "CMD200008",
+      "type": "ORDER_ID",
+      "sensitive": true
+    },
+    {
+      "text": "FR10000136",
+      "type": "VAT_ID",
+      "sensitive": true
+    },
+    {
+      "text": "812 345 108 00018",
+      "type": "SIRET",
+      "sensitive": true
+    },
+    {
+      "text": "PAYREF008XYZ987654",
+      "type": "PAYMENT_REF",
+      "sensitive": true
+    }
+  ],
+  "preserved_terms": [
+    "REF-309",
+    "Audit Securite Reseau",
+    "450.00 EUR",
+    "20 %",
+    "540.00 EUR",
+    "1",
+    "09/09/2026"
+  ],
+  "validation": {
+    "missing_entities_in_extracted_text": [],
+    "missing_preserved_in_extracted_text": [],
+    "valid": true
+  }
+}

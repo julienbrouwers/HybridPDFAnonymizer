@@ -1,0 +1,2639 @@
+{
+  "suite": "synthetic",
+  "use_llm": false,
+  "count": 30,
+  "pass": 15,
+  "partial_pass": 15,
+  "fail": 0,
+  "roundtrip_ok": 30,
+  "tp": 285,
+  "fp_preserved": 0,
+  "fn_leaks": 73,
+  "recall": 0.7961,
+  "precision_vs_preserved": 1.0,
+  "f1": 0.8865,
+  "per_category": {
+    "PERSON": {
+      "tp": 20,
+      "fn": 20,
+      "recall": 0.5
+    },
+    "ORG": {
+      "tp": 15,
+      "fn": 18,
+      "recall": 0.4545
+    },
+    "ADDRESS": {
+      "tp": 40,
+      "fn": 35,
+      "recall": 0.5333
+    },
+    "EMAIL": {
+      "tp": 30,
+      "fn": 0,
+      "recall": 1.0
+    },
+    "PHONE": {
+      "tp": 30,
+      "fn": 0,
+      "recall": 1.0
+    },
+    "INVOICE_ID": {
+      "tp": 30,
+      "fn": 0,
+      "recall": 1.0
+    },
+    "ORDER_ID": {
+      "tp": 30,
+      "fn": 0,
+      "recall": 1.0
+    },
+    "VAT_ID": {
+      "tp": 30,
+      "fn": 0,
+      "recall": 1.0
+    },
+    "SIRET": {
+      "tp": 30,
+      "fn": 0,
+      "recall": 1.0
+    },
+    "PAYMENT_REF": {
+      "tp": 30,
+      "fn": 0,
+      "recall": 1.0
+    }
+  },
+  "results": [
+    {
+      "document": "invoice_001.pdf",
+      "scanned": false,
+      "mode": "gabarit:synthetic_standard",
+      "llm_json_valid": null,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 11,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "PERSON": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORG": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ADDRESS": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORDER_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "VAT_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "SIRET": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PAYMENT_REF": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 6.881,
+        "regex": 0.689,
+        "tpl_match": 13.895,
+        "tpl_mask": 0.383,
+        "llm": 0.0,
+        "total": 21.849
+      }
+    },
+    {
+      "document": "invoice_002.pdf",
+      "scanned": false,
+      "mode": "gabarit:synthetic_standard",
+      "llm_json_valid": null,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 11,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "PERSON": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORG": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ADDRESS": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORDER_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "VAT_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "SIRET": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PAYMENT_REF": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 2.065,
+        "regex": 0.118,
+        "tpl_match": 0.696,
+        "tpl_mask": 0.383,
+        "llm": 0.0,
+        "total": 3.261
+      }
+    },
+    {
+      "document": "invoice_003.pdf",
+      "scanned": false,
+      "mode": "gabarit:synthetic_standard",
+      "llm_json_valid": null,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 11,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "PERSON": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORG": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ADDRESS": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORDER_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "VAT_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "SIRET": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PAYMENT_REF": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 2.076,
+        "regex": 0.107,
+        "tpl_match": 0.703,
+        "tpl_mask": 0.342,
+        "llm": 0.0,
+        "total": 3.228
+      }
+    },
+    {
+      "document": "invoice_004.pdf",
+      "scanned": false,
+      "mode": "gabarit:synthetic_standard",
+      "llm_json_valid": null,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 11,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "PERSON": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORG": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ADDRESS": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORDER_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "VAT_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "SIRET": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PAYMENT_REF": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 1.62,
+        "regex": 0.103,
+        "tpl_match": 0.731,
+        "tpl_mask": 0.342,
+        "llm": 0.0,
+        "total": 2.795
+      }
+    },
+    {
+      "document": "invoice_005.pdf",
+      "scanned": false,
+      "mode": "gabarit:synthetic_standard",
+      "llm_json_valid": null,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 11,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "PERSON": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORG": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ADDRESS": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORDER_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "VAT_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "SIRET": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PAYMENT_REF": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 1.579,
+        "regex": 0.112,
+        "tpl_match": 0.501,
+        "tpl_mask": 0.343,
+        "llm": 0.0,
+        "total": 2.535
+      }
+    },
+    {
+      "document": "invoice_006.pdf",
+      "scanned": false,
+      "mode": "gabarit:synthetic_standard",
+      "llm_json_valid": null,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 11,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "PERSON": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORG": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ADDRESS": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORDER_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "VAT_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "SIRET": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PAYMENT_REF": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 1.613,
+        "regex": 0.1,
+        "tpl_match": 0.511,
+        "tpl_mask": 0.331,
+        "llm": 0.0,
+        "total": 2.556
+      }
+    },
+    {
+      "document": "invoice_007.pdf",
+      "scanned": false,
+      "mode": "gabarit:synthetic_standard",
+      "llm_json_valid": null,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 11,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "PERSON": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORG": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ADDRESS": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORDER_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "VAT_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "SIRET": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PAYMENT_REF": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 1.646,
+        "regex": 0.103,
+        "tpl_match": 0.497,
+        "tpl_mask": 0.348,
+        "llm": 0.0,
+        "total": 2.595
+      }
+    },
+    {
+      "document": "invoice_008.pdf",
+      "scanned": false,
+      "mode": "gabarit:synthetic_standard",
+      "llm_json_valid": null,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 11,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "PERSON": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORG": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ADDRESS": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORDER_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "VAT_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "SIRET": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PAYMENT_REF": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 1.787,
+        "regex": 0.111,
+        "tpl_match": 0.623,
+        "tpl_mask": 0.372,
+        "llm": 0.0,
+        "total": 2.893
+      }
+    },
+    {
+      "document": "invoice_009.pdf",
+      "scanned": false,
+      "mode": "gabarit:synthetic_standard",
+      "llm_json_valid": null,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 11,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "PERSON": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORG": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ADDRESS": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORDER_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "VAT_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "SIRET": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PAYMENT_REF": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 1.78,
+        "regex": 0.11,
+        "tpl_match": 0.451,
+        "tpl_mask": 0.334,
+        "llm": 0.0,
+        "total": 2.674
+      }
+    },
+    {
+      "document": "invoice_010.pdf",
+      "scanned": false,
+      "mode": "gabarit:synthetic_standard",
+      "llm_json_valid": null,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 11,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "PERSON": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORG": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ADDRESS": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORDER_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "VAT_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "SIRET": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PAYMENT_REF": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 1.623,
+        "regex": 0.116,
+        "tpl_match": 0.398,
+        "tpl_mask": 0.332,
+        "llm": 0.0,
+        "total": 2.469
+      }
+    },
+    {
+      "document": "invoice_011.pdf",
+      "scanned": false,
+      "mode": "gabarit:synthetic_multi_address",
+      "llm_json_valid": null,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 14,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "PERSON": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORG": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ADDRESS": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORDER_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "VAT_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "SIRET": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PAYMENT_REF": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 1.567,
+        "regex": 0.112,
+        "tpl_match": 0.269,
+        "tpl_mask": 0.215,
+        "llm": 0.0,
+        "total": 2.164
+      }
+    },
+    {
+      "document": "invoice_012.pdf",
+      "scanned": false,
+      "mode": "gabarit:synthetic_multi_address",
+      "llm_json_valid": null,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 14,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "PERSON": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORG": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ADDRESS": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORDER_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "VAT_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "SIRET": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PAYMENT_REF": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 1.543,
+        "regex": 0.113,
+        "tpl_match": 0.298,
+        "tpl_mask": 0.209,
+        "llm": 0.0,
+        "total": 2.164
+      }
+    },
+    {
+      "document": "invoice_013.pdf",
+      "scanned": false,
+      "mode": "gabarit:synthetic_multi_address",
+      "llm_json_valid": null,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 14,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "PERSON": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORG": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ADDRESS": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORDER_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "VAT_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "SIRET": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PAYMENT_REF": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 1.634,
+        "regex": 0.117,
+        "tpl_match": 0.293,
+        "tpl_mask": 0.222,
+        "llm": 0.0,
+        "total": 2.268
+      }
+    },
+    {
+      "document": "invoice_014.pdf",
+      "scanned": false,
+      "mode": "gabarit:synthetic_multi_address",
+      "llm_json_valid": null,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 14,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "PERSON": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORG": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ADDRESS": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORDER_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "VAT_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "SIRET": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PAYMENT_REF": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 1.627,
+        "regex": 0.118,
+        "tpl_match": 0.366,
+        "tpl_mask": 0.234,
+        "llm": 0.0,
+        "total": 2.344
+      }
+    },
+    {
+      "document": "invoice_015.pdf",
+      "scanned": false,
+      "mode": "gabarit:synthetic_multi_address",
+      "llm_json_valid": null,
+      "status": "PASS",
+      "roundtrip": true,
+      "tp": 14,
+      "fp": 0,
+      "fn": 0,
+      "leaks": [],
+      "lost_preserved": [],
+      "per_category": {
+        "PERSON": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORG": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ADDRESS": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORDER_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "VAT_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "SIRET": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PAYMENT_REF": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 1.937,
+        "regex": 0.124,
+        "tpl_match": 0.36,
+        "tpl_mask": 0.23,
+        "llm": 0.0,
+        "total": 2.65
+      }
+    },
+    {
+      "document": "invoice_016.pdf",
+      "scanned": false,
+      "mode": "regex_only",
+      "llm_json_valid": null,
+      "status": "PARTIAL PASS",
+      "roundtrip": true,
+      "tp": 7,
+      "fp": 0,
+      "fn": 6,
+      "leaks": [
+        {
+          "text": "Nadia Michel",
+          "type": "PERSON",
+          "sensitive": true
+        },
+        {
+          "text": "BrightWare Ltd.",
+          "type": "ORG",
+          "sensitive": true
+        },
+        {
+          "text": "3 Impasse Pasteur",
+          "type": "ADDRESS",
+          "sensitive": true
+        },
+        {
+          "text": "75011 Paris",
+          "type": "ADDRESS",
+          "sensitive": true
+        },
+        {
+          "text": "NADIA MICHEL",
+          "type": "PERSON",
+          "sensitive": true
+        },
+        {
+          "text": "3 impasse pasteur",
+          "type": "ADDRESS",
+          "sensitive": true
+        }
+      ],
+      "lost_preserved": [],
+      "per_category": {
+        "PERSON": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "ORG": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "ADDRESS": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 3
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORDER_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "VAT_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "SIRET": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PAYMENT_REF": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 1.62,
+        "regex": 0.102,
+        "tpl_match": 0.828,
+        "tpl_mask": 0.0,
+        "llm": 0.0,
+        "total": 2.55
+      }
+    },
+    {
+      "document": "invoice_017.pdf",
+      "scanned": false,
+      "mode": "regex_only",
+      "llm_json_valid": null,
+      "status": "PARTIAL PASS",
+      "roundtrip": true,
+      "tp": 7,
+      "fp": 0,
+      "fn": 6,
+      "leaks": [
+        {
+          "text": "Paul Martin",
+          "type": "PERSON",
+          "sensitive": true
+        },
+        {
+          "text": "Delta Conseil SAS",
+          "type": "ORG",
+          "sensitive": true
+        },
+        {
+          "text": "19 Avenue Jean Jaurès",
+          "type": "ADDRESS",
+          "sensitive": true
+        },
+        {
+          "text": "33000 Bordeaux",
+          "type": "ADDRESS",
+          "sensitive": true
+        },
+        {
+          "text": "PAUL MARTIN",
+          "type": "PERSON",
+          "sensitive": true
+        },
+        {
+          "text": "19 avenue jean jaurès",
+          "type": "ADDRESS",
+          "sensitive": true
+        }
+      ],
+      "lost_preserved": [],
+      "per_category": {
+        "PERSON": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "ORG": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "ADDRESS": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 3
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORDER_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "VAT_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "SIRET": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PAYMENT_REF": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 1.551,
+        "regex": 0.109,
+        "tpl_match": 0.423,
+        "tpl_mask": 0.0,
+        "llm": 0.0,
+        "total": 2.082
+      }
+    },
+    {
+      "document": "invoice_018.pdf",
+      "scanned": false,
+      "mode": "regex_only",
+      "llm_json_valid": null,
+      "status": "PARTIAL PASS",
+      "roundtrip": true,
+      "tp": 7,
+      "fp": 0,
+      "fn": 6,
+      "leaks": [
+        {
+          "text": "Emma Robert",
+          "type": "PERSON",
+          "sensitive": true
+        },
+        {
+          "text": "Veloce Distribution SARL",
+          "type": "ORG",
+          "sensitive": true
+        },
+        {
+          "text": "55 Rue Nationale",
+          "type": "ADDRESS",
+          "sensitive": true
+        },
+        {
+          "text": "67000 Strasbourg",
+          "type": "ADDRESS",
+          "sensitive": true
+        },
+        {
+          "text": "EMMA ROBERT",
+          "type": "PERSON",
+          "sensitive": true
+        },
+        {
+          "text": "55 rue nationale",
+          "type": "ADDRESS",
+          "sensitive": true
+        }
+      ],
+      "lost_preserved": [],
+      "per_category": {
+        "PERSON": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "ORG": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "ADDRESS": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 3
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORDER_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "VAT_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "SIRET": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PAYMENT_REF": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 1.51,
+        "regex": 0.104,
+        "tpl_match": 0.384,
+        "tpl_mask": 0.0,
+        "llm": 0.0,
+        "total": 1.998
+      }
+    },
+    {
+      "document": "invoice_019.pdf",
+      "scanned": false,
+      "mode": "regex_only",
+      "llm_json_valid": null,
+      "status": "PARTIAL PASS",
+      "roundtrip": true,
+      "tp": 7,
+      "fp": 0,
+      "fn": 6,
+      "leaks": [
+        {
+          "text": "Thomas Simon",
+          "type": "PERSON",
+          "sensitive": true
+        },
+        {
+          "text": "Nordic Trade B.V.",
+          "type": "ORG",
+          "sensitive": true
+        },
+        {
+          "text": "7 Allée des Chênes",
+          "type": "ADDRESS",
+          "sensitive": true
+        },
+        {
+          "text": "06000 Nice",
+          "type": "ADDRESS",
+          "sensitive": true
+        },
+        {
+          "text": "THOMAS SIMON",
+          "type": "PERSON",
+          "sensitive": true
+        },
+        {
+          "text": "7 allée des chênes",
+          "type": "ADDRESS",
+          "sensitive": true
+        }
+      ],
+      "lost_preserved": [],
+      "per_category": {
+        "PERSON": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "ORG": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "ADDRESS": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 3
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORDER_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "VAT_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "SIRET": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PAYMENT_REF": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 1.504,
+        "regex": 0.105,
+        "tpl_match": 0.417,
+        "tpl_mask": 0.0,
+        "llm": 0.0,
+        "total": 2.026
+      }
+    },
+    {
+      "document": "invoice_020.pdf",
+      "scanned": false,
+      "mode": "regex_only",
+      "llm_json_valid": null,
+      "status": "PARTIAL PASS",
+      "roundtrip": true,
+      "tp": 7,
+      "fp": 0,
+      "fn": 6,
+      "leaks": [
+        {
+          "text": "Julie Dupont",
+          "type": "PERSON",
+          "sensitive": true
+        },
+        {
+          "text": "Horizon Industrie SAS",
+          "type": "ORG",
+          "sensitive": true
+        },
+        {
+          "text": "31 Cours Lafayette",
+          "type": "ADDRESS",
+          "sensitive": true
+        },
+        {
+          "text": "13001 Marseille",
+          "type": "ADDRESS",
+          "sensitive": true
+        },
+        {
+          "text": "JULIE DUPONT",
+          "type": "PERSON",
+          "sensitive": true
+        },
+        {
+          "text": "31 cours lafayette",
+          "type": "ADDRESS",
+          "sensitive": true
+        }
+      ],
+      "lost_preserved": [],
+      "per_category": {
+        "PERSON": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "ORG": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "ADDRESS": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 3
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORDER_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "VAT_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "SIRET": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PAYMENT_REF": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 1.578,
+        "regex": 0.111,
+        "tpl_match": 0.446,
+        "tpl_mask": 0.0,
+        "llm": 0.0,
+        "total": 2.135
+      }
+    },
+    {
+      "document": "invoice_021.pdf",
+      "scanned": false,
+      "mode": "regex_only",
+      "llm_json_valid": null,
+      "status": "PARTIAL PASS",
+      "roundtrip": true,
+      "tp": 7,
+      "fp": 0,
+      "fn": 5,
+      "leaks": [
+        {
+          "text": "Jean Petit",
+          "type": "PERSON",
+          "sensitive": true
+        },
+        {
+          "text": "Atelier Nord SAS",
+          "type": "ORG",
+          "sensitive": true
+        },
+        {
+          "text": "10 Rue des Lilas",
+          "type": "ADDRESS",
+          "sensitive": true
+        },
+        {
+          "text": "59000 Lille",
+          "type": "ADDRESS",
+          "sensitive": true
+        },
+        {
+          "text": "Nordic Systems GmbH",
+          "type": "ORG",
+          "sensitive": true
+        }
+      ],
+      "lost_preserved": [],
+      "per_category": {
+        "PERSON": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "ORG": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "ADDRESS": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORDER_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "VAT_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "SIRET": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PAYMENT_REF": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 1.565,
+        "regex": 0.106,
+        "tpl_match": 0.445,
+        "tpl_mask": 0.0,
+        "llm": 0.0,
+        "total": 2.116
+      }
+    },
+    {
+      "document": "invoice_022.pdf",
+      "scanned": false,
+      "mode": "regex_only",
+      "llm_json_valid": null,
+      "status": "PARTIAL PASS",
+      "roundtrip": true,
+      "tp": 7,
+      "fp": 0,
+      "fn": 5,
+      "leaks": [
+        {
+          "text": "Claire Laurent",
+          "type": "PERSON",
+          "sensitive": true
+        },
+        {
+          "text": "Hexa Solutions SARL",
+          "type": "ORG",
+          "sensitive": true
+        },
+        {
+          "text": "24 Avenue Victor Hugo",
+          "type": "ADDRESS",
+          "sensitive": true
+        },
+        {
+          "text": "69003 Lyon",
+          "type": "ADDRESS",
+          "sensitive": true
+        },
+        {
+          "text": "Global Trade Ltd.",
+          "type": "ORG",
+          "sensitive": true
+        }
+      ],
+      "lost_preserved": [],
+      "per_category": {
+        "PERSON": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "ORG": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "ADDRESS": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORDER_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "VAT_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "SIRET": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PAYMENT_REF": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 1.845,
+        "regex": 0.116,
+        "tpl_match": 0.56,
+        "tpl_mask": 0.0,
+        "llm": 0.0,
+        "total": 2.521
+      }
+    },
+    {
+      "document": "invoice_023.pdf",
+      "scanned": false,
+      "mode": "regex_only",
+      "llm_json_valid": null,
+      "status": "PARTIAL PASS",
+      "roundtrip": true,
+      "tp": 7,
+      "fp": 0,
+      "fn": 5,
+      "leaks": [
+        {
+          "text": "Marc Lefebvre",
+          "type": "PERSON",
+          "sensitive": true
+        },
+        {
+          "text": "Cloud Bretagne S.A.S.",
+          "type": "ORG",
+          "sensitive": true
+        },
+        {
+          "text": "8 Boulevard Haussmann",
+          "type": "ADDRESS",
+          "sensitive": true
+        },
+        {
+          "text": "35000 Rennes",
+          "type": "ADDRESS",
+          "sensitive": true
+        },
+        {
+          "text": "Benelux Cloud B.V.",
+          "type": "ORG",
+          "sensitive": true
+        }
+      ],
+      "lost_preserved": [],
+      "per_category": {
+        "PERSON": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "ORG": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "ADDRESS": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORDER_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "VAT_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "SIRET": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PAYMENT_REF": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 1.689,
+        "regex": 0.108,
+        "tpl_match": 0.42,
+        "tpl_mask": 0.0,
+        "llm": 0.0,
+        "total": 2.216
+      }
+    },
+    {
+      "document": "invoice_024.pdf",
+      "scanned": false,
+      "mode": "regex_only",
+      "llm_json_valid": null,
+      "status": "PARTIAL PASS",
+      "roundtrip": true,
+      "tp": 7,
+      "fp": 0,
+      "fn": 4,
+      "leaks": [
+        {
+          "text": "Sophie Bernard",
+          "type": "PERSON",
+          "sensitive": true
+        },
+        {
+          "text": "EuroTech Logistics GmbH",
+          "type": "ORG",
+          "sensitive": true
+        },
+        {
+          "text": "15 Place de la Gare",
+          "type": "ADDRESS",
+          "sensitive": true
+        },
+        {
+          "text": "31000 Toulouse",
+          "type": "ADDRESS",
+          "sensitive": true
+        }
+      ],
+      "lost_preserved": [],
+      "per_category": {
+        "PERSON": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "ORG": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "ADDRESS": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORDER_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "VAT_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "SIRET": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PAYMENT_REF": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 1.739,
+        "regex": 0.126,
+        "tpl_match": 0.445,
+        "tpl_mask": 0.0,
+        "llm": 0.0,
+        "total": 2.311
+      }
+    },
+    {
+      "document": "invoice_025.pdf",
+      "scanned": false,
+      "mode": "regex_only",
+      "llm_json_valid": null,
+      "status": "PARTIAL PASS",
+      "roundtrip": true,
+      "tp": 7,
+      "fp": 0,
+      "fn": 4,
+      "leaks": [
+        {
+          "text": "Luc Moreau",
+          "type": "PERSON",
+          "sensitive": true
+        },
+        {
+          "text": "Alpine Services S.à r.l.",
+          "type": "ORG",
+          "sensitive": true
+        },
+        {
+          "text": "42 Rue de la République",
+          "type": "ADDRESS",
+          "sensitive": true
+        },
+        {
+          "text": "44000 Nantes",
+          "type": "ADDRESS",
+          "sensitive": true
+        }
+      ],
+      "lost_preserved": [],
+      "per_category": {
+        "PERSON": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "ORG": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "ADDRESS": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORDER_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "VAT_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "SIRET": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PAYMENT_REF": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 1.728,
+        "regex": 0.125,
+        "tpl_match": 0.388,
+        "tpl_mask": 0.0,
+        "llm": 0.0,
+        "total": 2.242
+      }
+    },
+    {
+      "document": "invoice_026.pdf",
+      "scanned": false,
+      "mode": "regex_only",
+      "llm_json_valid": null,
+      "status": "PARTIAL PASS",
+      "roundtrip": true,
+      "tp": 7,
+      "fp": 0,
+      "fn": 4,
+      "leaks": [
+        {
+          "text": "Nadia Michel",
+          "type": "PERSON",
+          "sensitive": true
+        },
+        {
+          "text": "BrightWare Ltd.",
+          "type": "ORG",
+          "sensitive": true
+        },
+        {
+          "text": "3 Impasse Pasteur",
+          "type": "ADDRESS",
+          "sensitive": true
+        },
+        {
+          "text": "75011 Paris",
+          "type": "ADDRESS",
+          "sensitive": true
+        }
+      ],
+      "lost_preserved": [],
+      "per_category": {
+        "PERSON": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "ORG": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "ADDRESS": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORDER_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "VAT_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "SIRET": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PAYMENT_REF": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 1.711,
+        "regex": 0.119,
+        "tpl_match": 0.449,
+        "tpl_mask": 0.0,
+        "llm": 0.0,
+        "total": 2.28
+      }
+    },
+    {
+      "document": "invoice_027.pdf",
+      "scanned": false,
+      "mode": "regex_only",
+      "llm_json_valid": null,
+      "status": "PARTIAL PASS",
+      "roundtrip": true,
+      "tp": 7,
+      "fp": 0,
+      "fn": 4,
+      "leaks": [
+        {
+          "text": "Paul Martin",
+          "type": "PERSON",
+          "sensitive": true
+        },
+        {
+          "text": "Delta Conseil SAS",
+          "type": "ORG",
+          "sensitive": true
+        },
+        {
+          "text": "19 Avenue Jean Jaurès",
+          "type": "ADDRESS",
+          "sensitive": true
+        },
+        {
+          "text": "33000 Bordeaux",
+          "type": "ADDRESS",
+          "sensitive": true
+        }
+      ],
+      "lost_preserved": [],
+      "per_category": {
+        "PERSON": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "ORG": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "ADDRESS": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORDER_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "VAT_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "SIRET": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PAYMENT_REF": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 1.488,
+        "regex": 0.088,
+        "tpl_match": 0.491,
+        "tpl_mask": 0.0,
+        "llm": 0.0,
+        "total": 2.068
+      }
+    },
+    {
+      "document": "invoice_028.pdf",
+      "scanned": false,
+      "mode": "regex_only",
+      "llm_json_valid": null,
+      "status": "PARTIAL PASS",
+      "roundtrip": true,
+      "tp": 7,
+      "fp": 0,
+      "fn": 4,
+      "leaks": [
+        {
+          "text": "Emma Robert",
+          "type": "PERSON",
+          "sensitive": true
+        },
+        {
+          "text": "Veloce Distribution SARL",
+          "type": "ORG",
+          "sensitive": true
+        },
+        {
+          "text": "55 Rue Nationale",
+          "type": "ADDRESS",
+          "sensitive": true
+        },
+        {
+          "text": "67000 Strasbourg",
+          "type": "ADDRESS",
+          "sensitive": true
+        }
+      ],
+      "lost_preserved": [],
+      "per_category": {
+        "PERSON": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "ORG": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "ADDRESS": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORDER_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "VAT_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "SIRET": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PAYMENT_REF": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 1.498,
+        "regex": 0.088,
+        "tpl_match": 0.439,
+        "tpl_mask": 0.0,
+        "llm": 0.0,
+        "total": 2.024
+      }
+    },
+    {
+      "document": "invoice_029.pdf",
+      "scanned": false,
+      "mode": "regex_only",
+      "llm_json_valid": null,
+      "status": "PARTIAL PASS",
+      "roundtrip": true,
+      "tp": 7,
+      "fp": 0,
+      "fn": 4,
+      "leaks": [
+        {
+          "text": "Thomas Simon",
+          "type": "PERSON",
+          "sensitive": true
+        },
+        {
+          "text": "Nordic Trade B.V.",
+          "type": "ORG",
+          "sensitive": true
+        },
+        {
+          "text": "7 Allée des Chênes",
+          "type": "ADDRESS",
+          "sensitive": true
+        },
+        {
+          "text": "06000 Nice",
+          "type": "ADDRESS",
+          "sensitive": true
+        }
+      ],
+      "lost_preserved": [],
+      "per_category": {
+        "PERSON": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "ORG": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "ADDRESS": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORDER_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "VAT_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "SIRET": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PAYMENT_REF": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 1.748,
+        "regex": 0.13,
+        "tpl_match": 0.727,
+        "tpl_mask": 0.0,
+        "llm": 0.0,
+        "total": 2.605
+      }
+    },
+    {
+      "document": "invoice_030.pdf",
+      "scanned": false,
+      "mode": "regex_only",
+      "llm_json_valid": null,
+      "status": "PARTIAL PASS",
+      "roundtrip": true,
+      "tp": 7,
+      "fp": 0,
+      "fn": 4,
+      "leaks": [
+        {
+          "text": "Julie Dupont",
+          "type": "PERSON",
+          "sensitive": true
+        },
+        {
+          "text": "Horizon Industrie SAS",
+          "type": "ORG",
+          "sensitive": true
+        },
+        {
+          "text": "31 Cours Lafayette",
+          "type": "ADDRESS",
+          "sensitive": true
+        },
+        {
+          "text": "13001 Marseille",
+          "type": "ADDRESS",
+          "sensitive": true
+        }
+      ],
+      "lost_preserved": [],
+      "per_category": {
+        "PERSON": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "ORG": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "ADDRESS": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "EMAIL": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PHONE": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "INVOICE_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "ORDER_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "VAT_ID": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "SIRET": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "PAYMENT_REF": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "timings_ms": {
+        "load": 1.826,
+        "regex": 0.102,
+        "tpl_match": 0.529,
+        "tpl_mask": 0.0,
+        "llm": 0.0,
+        "total": 2.458
+      }
+    }
+  ]
+}

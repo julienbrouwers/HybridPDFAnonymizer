@@ -1,0 +1,27 @@
+{
+  "id": "adv_029",
+  "slug": "order_id_variations",
+  "document": "adv_029_order_id_variations.pdf",
+  "scanned": false,
+  "note": "",
+  "expected_entities": [
+    {
+      "text": "FAC-2026-929",
+      "type": "INVOICE_ID",
+      "sensitive": true
+    },
+    {
+      "text": "403-9988776-1122334",
+      "type": "ORDER_ID",
+      "sensitive": true
+    },
+    {
+      "text": "CMD900029",
+      "type": "ORDER_ID",
+      "sensitive": true
+    }
+  ],
+  "preserved_terms": [
+    "310.00 EUR"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "adv_046",
+  "slug": "edge_case_46",
+  "document": "adv_046_edge_case_46.pdf",
+  "scanned": false,
+  "note": "",
+  "expected_entities": [
+    {
+      "text": "FAC-2026-946",
+      "type": "INVOICE_ID",
+      "sensitive": true
+    },
+    {
+      "text": "Camille Girard",
+      "type": "PERSON",
+      "sensitive": true
+    },
+    {
+      "text": "Nova Cloud SARL",
+      "type": "ORG",
+      "sensitive": true
+    },
+    {
+      "text": "billing46@vendor-46.test",
+      "type": "EMAIL",
+      "sensitive": true
+    },
+    {
+      "text": "06 46 56 66 76",
+      "type": "PHONE",
+      "sensitive": true
+    }
+  ],
+  "preserved_terms": [
+    "29/02/2024",
+    "Spectromètre X-46",
+    "14,327.89 EUR",
+    "20 %"
+  ]
+}

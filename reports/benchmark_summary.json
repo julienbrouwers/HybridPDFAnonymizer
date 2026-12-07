@@ -1,0 +1,41 @@
+{
+  "timestamp": "2026-12-07 16:06:52",
+  "python_version": "3.14.0",
+  "os": "Windows-11-10.0.26300-SP0",
+  "ollama_version": "ollama version is 0.40.18",
+  "model": "qwen3.5:4b",
+  "num_ctx": 4096,
+  "ollama_ps": "NAME          ID              SIZE      PROCESSOR          CONTEXT    RUNNER      UNTIL              \nqwen3.5:4b    d8b0f5e9760c    3.2 GB    31%/69% CPU/GPU    4096       llamacpp    4 minutes from now",
+  "deterministic_python_10x": {
+    "n": 10,
+    "mean_ms": 3.52,
+    "p50_ms": 2.58,
+    "p95_ms": 11.14,
+    "min_ms": 2.37,
+    "max_ms": 11.14
+  },
+  "deterministic_breakdown_mean_ms": {
+    "load_pdf": 3.1,
+    "regex": 0.233,
+    "template_plus_deanonymize": 0.185
+  },
+  "qwen_cold_start_ms": 24422.57,
+  "qwen_cold_tokens": 544,
+  "qwen_warm_10x": {
+    "n": 10,
+    "mean_ms": 12258.05,
+    "p50_ms": 12410.41,
+    "p95_ms": 13216.61,
+    "min_ms": 11057.51,
+    "max_ms": 13216.61
+  },
+  "qwen_warm_mean_tokens": 544.0,
+  "hybrid_50_50_10x": {
+    "n": 10,
+    "mean_ms": 9013.94,
+    "p50_ms": 8100.4,
+    "p95_ms": 20744.71,
+    "min_ms": 3.74,
+    "max_ms": 20744.71
+  }
+}

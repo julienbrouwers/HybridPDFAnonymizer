@@ -1,0 +1,39 @@
+{
+  "id": "adv_043",
+  "slug": "edge_case_43",
+  "document": "adv_043_edge_case_43.pdf",
+  "scanned": false,
+  "note": "",
+  "expected_entities": [
+    {
+      "text": "FAC-2026-943",
+      "type": "INVOICE_ID",
+      "sensitive": true
+    },
+    {
+      "text": "CHLOÉ GARNIER",
+      "type": "PERSON",
+      "sensitive": true
+    },
+    {
+      "text": "Vega Conseil GmbH",
+      "type": "ORG",
+      "sensitive": true
+    },
+    {
+      "text": "billing43@vendor-43.test",
+      "type": "EMAIL",
+      "sensitive": true
+    },
+    {
+      "text": "06 43 53 63 73",
+      "type": "PHONE",
+      "sensitive": true
+    }
+  ],
+  "preserved_terms": [
+    "Support Niveau 2",
+    "450.00 EUR",
+    "20 %"
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "document": "invoice_003.pdf",
+  "category": "simple",
+  "pages": 1,
+  "expected_entities": [
+    {
+      "text": "Marc Lefebvre",
+      "type": "PERSON",
+      "sensitive": true
+    },
+    {
+      "text": "Cloud Bretagne S.A.S.",
+      "type": "ORG",
+      "sensitive": true
+    },
+    {
+      "text": "8 Boulevard Haussmann",
+      "type": "ADDRESS",
+      "sensitive": true
+    },
+    {
+      "text": "35000 Rennes",
+      "type": "ADDRESS",
+      "sensitive": true
+    },
+    {
+      "text": "marc.lefebvre3@example-corp.test",
+      "type": "EMAIL",
+      "sensitive": true
+    },
+    {
+      "text": "06 13 23 33 43",
+      "type": "PHONE",
+      "sensitive": true
+    },
+    {
+      "text": "#FA100003",
+      "type": "INVOICE_ID",
+      "sensitive": true
+    },
+    {
+      "text": "403-1000003-2000003",
+      "type": "ORDER_ID",
+      "sensitive": true
+    },
+    {
+      "text": "LU20000039",
+      "type": "VAT_ID",
+      "sensitive": true
+    },
+    {
+      "text": "812 345 103 00013",
+      "type": "SIRET",
+      "sensitive": true
+    },
+    {
+      "text": "PAYREF003XYZ987654",
+      "type": "PAYMENT_REF",
+      "sensitive": true
+    }
+  ],
+  "preserved_terms": [
+    "REF-309",
+    "Audit Securite Reseau",
+    "450.00 EUR",
+    "20 %",
+    "540.00 EUR",
+    "1",
+    "04/04/2026"
+  ],
+  "validation": {
+    "missing_entities_in_extracted_text": [],
+    "missing_preserved_in_extracted_text": [],
+    "valid": true
+  }
+}

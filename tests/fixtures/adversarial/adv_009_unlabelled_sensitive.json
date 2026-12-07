@@ -1,0 +1,37 @@
+{
+  "id": "adv_009",
+  "slug": "unlabelled_sensitive",
+  "document": "adv_009_unlabelled_sensitive.pdf",
+  "scanned": false,
+  "note": "",
+  "expected_entities": [
+    {
+      "text": "Julie Robert",
+      "type": "PERSON",
+      "sensitive": true
+    },
+    {
+      "text": "22 Avenue Gambetta",
+      "type": "ADDRESS",
+      "sensitive": true
+    },
+    {
+      "text": "33000 Bordeaux",
+      "type": "ADDRESS",
+      "sensitive": true
+    },
+    {
+      "text": "julie.robert@domaine.test",
+      "type": "EMAIL",
+      "sensitive": true
+    },
+    {
+      "text": "FAC-2026-909",
+      "type": "INVOICE_ID",
+      "sensitive": true
+    }
+  ],
+  "preserved_terms": [
+    "49.00 EUR"
+  ]
+}
