@@ -1,5 +1,7 @@
 # Anonymisation locale de factures PDF (Regex + Ollama)
 
+Par [Julien Brouwers](https://julienbrouwers.fr), consultant IA & Produit. Article : [L'hybride en pratique pour anonymiser ses factures PDF](https://www.linkedin.com/pulse/llm-local-cloud-lhybride-en-pratique-pour-anonymiser-ses-brouwers-tib3f/).
+
 Dépôt minimaliste accompagnant l'article hors-série de la série *« LLM locaux : ce que je peux vraiment faire avec un PC »*.
 
 Il montre comment extraire le texte d'une facture PDF en local, masquer les identifiants structurés par expressions régulières, extraire les entités restantes (noms, sociétés, adresses) avec un modèle local (`qwen3.5:4b` via Ollama), et conserver un coffre local pour désanonymiser la réponse au retour.
